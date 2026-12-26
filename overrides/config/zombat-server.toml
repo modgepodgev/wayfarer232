@@ -1,0 +1,110 @@
+#How hard blows land. Player-on-mob damage is never scaled here.
+[damage]
+	#Damage of one player's swing on another player.
+	# Default: 0.85
+	# Range: 0.0 ~ 4.0
+	playerVsPlayer = 0.85
+	#Damage of an armed mob's swing on a player (pillagers, skeletons, piglins with blades).
+	# Default: 0.85
+	# Range: 0.0 ~ 4.0
+	mobVsPlayer = 0.85
+	#Against players, each hit further into a combo deals this much less (0.05 = 2nd hit 95%, 3rd 90%).
+	#At the defaults a pillager's full iron-sword combo does about 4.5 hearts to someone in full iron.
+	# Default: 0.05
+	# Range: 0.0 ~ 0.5
+	comboFalloff = 0.05
+	#The least a late combo hit is scaled to by comboFalloff.
+	# Default: 0.9
+	# Range: 0.1 ~ 1.0
+	comboFloor = 0.9
+	#Multiplier on the riposte: the first hit on someone whose guard you just broke.
+	# Default: 1.5
+	# Range: 1.0 ~ 4.0
+	riposte = 1.5
+	#How long (ticks) a broken guard stays open to a riposte from whoever broke it.
+	# Default: 30
+	# Range: 0 ~ 100
+	riposteWindow = 30
+	#Multiplier on a counter hit (catching someone mid-windup or mid-recovery).
+	# Default: 1.25
+	# Range: 1.0 ~ 3.0
+	counter = 1.25
+	#Multiplier on a second attacker's hit while you are still reeling from the first (no new stun either).
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	pileOn = 0.6
+	#Multiplier on unarmed mobs' telegraphed blows (zombies, spiders, golems, ravagers...).
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	mobBlows = 1.0
+
+[combat]
+	#Sword combos on players pop them up into juggles while they are airborne.
+	juggles = true
+	#A second attacker cannot stun you again while you reel from the first (stops two blades blending you).
+	stunLockProtection = true
+	#A live blade cuts arrows and other projectiles out of the air.
+	cutArrows = true
+	#A spin attack mows short and tall grass around you.
+	spinCutsGrass = true
+
+#Enemy behaviour. Per-mob tuning lives in datapacks: data/<namespace>/zombat/mob_styles/*.json
+[mobs]
+	#Master switch: off leaves every mob as vanilla.
+	enabled = true
+	#Melee mobs wind up before their blows land, so they can be dodged and guarded.
+	telegraphs = true
+	#Skeletons, piglins and illagers with blades fight with the same swings, guards and clashes as you.
+	armedFighters = true
+	#Mobs waiting their turn circle you instead of crowding in.
+	circling = true
+	#Archers in a crowd wait longer between shots during a sword fight.
+	archerSpacing = true
+	#Archers step aside to shoot past their own melee allies.
+	archerFlanking = true
+	#Hurt elites turn cautious; hurt brutes turn reckless.
+	lowHealthBehaviour = true
+	#A zombie that spots you calls the idle zombies nearby.
+	zombieSwarm = true
+	#Locking on to an enderman counts as looking it in the eye.
+	endermanLockAggro = true
+	#Iron golems sometimes slam the ground, throwing up everything hostile around them.
+	golemSlam = true
+	#Witches throw helpful potions to illagers away from players.
+	witchSupport = true
+	#Mobs carrying a bow (or crossbow) and a blade swap between them by distance.
+	weaponSwitching = true
+	#Skeletons, piglins and illagers pick up better swords, axes, shields and bows that players drop.
+	scavenging = true
+
+#Chances (0 to 1) of mobs spawning with gear for close quarters.
+[spawns]
+	# Default: 0.4
+	# Range: 0.0 ~ 1.0
+	skeletonSword = 0.4
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	skeletonAxe = 0.1
+	#Of those with swords.
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	skeletonShield = 0.2
+	#A bow in hand and a sword at the belt.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	skeletonBoth = 0.15
+	#A natural night skeleton bringing a group (archers, a swordsman, an unarmed one).
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	skeletonGroups = 0.6
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	pillagerSword = 0.25
+	#Of those with swords.
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	pillagerShield = 0.3
+	#A crossbow in hand and a sword at the belt.
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	pillagerBoth = 0.2

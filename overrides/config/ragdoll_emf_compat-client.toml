@@ -1,0 +1,15 @@
+[compat]
+	#Master switch for the Ragdoll <-> EMF fixes.
+	enabled = true
+	#Stop EMF/Fresh Animations from animating a body while it is ragdolled,
+	#and snap its custom parts back to their rest pose so they follow the physics limbs.
+	freezeAnimationsWhileRagdolled = true
+	#Give Ragdoll the vanilla cube of each EMF-replaced part (not drawn)
+	#so it can line the limb up with its physics box.
+	alignWithVanillaCubes = true
+	#Build the physics body from the vanilla model instead of the EMF model tree.
+	vanillaPhysicsGeometry = true
+	#Start the physics body in the entity's current (vanilla) limb pose instead of the rest pose.
+	copyPoseToGeometry = true
+	#Fallback: render ragdolled entities with the vanilla model instead of the EMF one.
+	vanillaModelWhileRagdolled = false

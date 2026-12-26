@@ -1,0 +1,22 @@
+{
+  "name": "EMF x Ragdoll Compat",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1840622",
+      "slug": "emf-x-ragdoll-compat",
+      "versionId": "9917456",
+      "versionNumber": "ragdoll_emf_compat-1.0.0.jar",
+      "filename": "ragdoll_emf_compat-1.0.0.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9917/456/ragdoll_emf_compat-1.0.0.jar",
+      "sha1": "a38e3a73731542d851aa0ca4b6a3e419c2f01dc7",
+      "fileSize": 22634
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

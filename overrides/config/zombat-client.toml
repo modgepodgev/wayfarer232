@@ -1,0 +1,32 @@
+[camera]
+	#Camera shake from slams and heavy blows (0 = off).
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	screenShake = 1.0
+	#The brief freeze when a blow lands hard.
+	hitstop = true
+	#Your camera gives a little toward whoever you hit.
+	hitNudge = true
+	#The lock-on camera pulls back and up when several enemies are near.
+	crowdFraming = true
+
+[hud]
+	#The height bands beside you (and your target while it aims or guards).
+	bandDisplay = true
+	#Incoming mob blows flash faintly on your band.
+	mobThreats = true
+
+[targeting]
+	#A quick mouse flick while locked on moves the lock to the next enemy.
+	flickSwitch = true
+	#How fast a flick must be (higher = harder to trigger by accident).
+	# Default: 260.0
+	# Range: 60.0 ~ 1000.0
+	flickThreshold = 260.0
+	#Third person, not locked on: swings turn you slightly toward the enemy nearest your aim (never in first person).
+	swingSteering = true
+
+[effects]
+	swordTrails = true
+	#The tick when your aim or guard changes height.
+	bandStepSound = true

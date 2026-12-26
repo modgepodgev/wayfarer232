@@ -174,7 +174,11 @@
     },
     {
       "path": "content/mods/create-aeronautics.json",
-      "sha1": "54ef6b93862f7640fa86bfa335569802c4aa163a"
+      "sha1": "767f0875c19e8a13158cbd2429e8d687ee68526a"
+    },
+    {
+      "path": "content/mods/create-emf-compat-skyhook.json",
+      "sha1": "85aba04746671599acc12bd622c5970a6bfc82fa"
     },
     {
       "path": "content/mods/create-picky-wheels.json",
@@ -182,7 +186,7 @@
     },
     {
       "path": "content/mods/create.json",
-      "sha1": "93f7d104cdb0e8b0a6cba088784de7cfe76556d4"
+      "sha1": "1807f94819eb635f180ea45dfa1446f5de8f9e76"
     },
     {
       "path": "content/mods/ctrl-q.json",
@@ -257,12 +261,28 @@
       "sha1": "4419a290606c90a09be25582a820de6472e0f0bc"
     },
     {
+      "path": "content/mods/emf-compat-core.json",
+      "sha1": "c9b7c639251590739114ffc6f764233d45f67a80"
+    },
+    {
+      "path": "content/mods/emf-compat-exposure.json",
+      "sha1": "57695e0e214e6b9064981bd48353e31abfb09b60"
+    },
+    {
+      "path": "content/mods/emf-compat-watut.json",
+      "sha1": "cad96ac45319d3bd9838dc2dd454453281b244f1"
+    },
+    {
+      "path": "content/mods/emf-x-ragdoll-compat.json",
+      "sha1": "1b82a2a4e6caf2a31459ecb0f323e88c7237ddc1"
+    },
+    {
       "path": "content/mods/emi.json",
       "sha1": "6d972f4bca48385b606339a6cd925674f402b81d"
     },
     {
       "path": "content/mods/entity-model-features.json",
-      "sha1": "721a702d343b1c05f4b656a4a4d426ab33268a96"
+      "sha1": "0ee254ca145e52e652055981753d67214036841f"
     },
     {
       "path": "content/mods/entity-pin-cushions.json",
@@ -294,7 +314,7 @@
     },
     {
       "path": "content/mods/exposure.json",
-      "sha1": "3244fec9efccf9464c55426fdf86ce9d593b5c60"
+      "sha1": "4dd908a7221455e00aa54f24cc2ba4cb7700156d"
     },
     {
       "path": "content/mods/fallingleavesforge.json",
@@ -502,7 +522,7 @@
     },
     {
       "path": "content/mods/not-enough-animations.json",
-      "sha1": "27d7a2ae95f776475bf2dc4b5d9c9629b4356a57"
+      "sha1": "397a06d3b47d1a377ac88f6abfb5f9874214eb56"
     },
     {
       "path": "content/mods/notenoughrecipebook.json",
@@ -786,7 +806,7 @@
     },
     {
       "path": "content/mods/what-are-they-up-to.json",
-      "sha1": "5fe1c1560d32efcf5ee9d3c0a21a600aa6f7261a"
+      "sha1": "4e9f9ef3b51038d81a6ac9014028d91e4dace1e4"
     },
     {
       "path": "content/mods/yacl.json",
@@ -914,7 +934,7 @@
     },
     {
       "path": "overrides/config/asyncparticles/asyncparticles-mixin.properties",
-      "sha1": "7447efac0e4a3d5823d0bf522826a938451abe24"
+      "sha1": "bf93d64fca9d8b5a9f8b2593ed04a5ea492be3d5"
     },
     {
       "path": "overrides/config/asyncparticles/asyncparticles.json",
@@ -1101,6 +1121,10 @@
       "sha1": "ce00cfd470c1b75a25de50f0c9c902f254020b0b"
     },
     {
+      "path": "overrides/config/emf_compat.json",
+      "sha1": "06517b225bd3c1c5177ff2f2232ee573fefe9793"
+    },
+    {
       "path": "overrides/config/emi.css",
       "sha1": "1fd36cbb54a520e3caa0a42dba1ef709d8c598b5"
     },
@@ -1222,7 +1246,7 @@
     },
     {
       "path": "overrides/config/fancymenu/options.txt",
-      "sha1": "efaadf32e1e0c93b464e06cf87e83f9a36391435"
+      "sha1": "fa378b37c0057d6ec5e74676a60308de64effdb7"
     },
     {
       "path": "overrides/config/fancymenu/ui_themes/cherry_blossom.json",
@@ -1494,7 +1518,7 @@
     },
     {
       "path": "overrides/config/packetfixer.properties",
-      "sha1": "a29b444df073567af147121d87dfb1088b6d4b24"
+      "sha1": "fad537186e8e567229b360ec977ea7201b94dce2"
     },
     {
       "path": "overrides/config/particlerain/config.json",
@@ -1539,6 +1563,10 @@
     {
       "path": "overrides/config/ragdoll-common.toml",
       "sha1": "aa584f397e3cbcd4381bf6b405edc7f8352aaf52"
+    },
+    {
+      "path": "overrides/config/ragdoll_emf_compat-client.toml",
+      "sha1": "3400bc4047a38de6153fea5bc8463fdaca19c737"
     },
     {
       "path": "overrides/config/reliable_recipes.json",
@@ -1654,7 +1682,7 @@
     },
     {
       "path": "overrides/config/sodium-options.json",
-      "sha1": "486f3977b91f359122daf8dbd84dde3fcaa0a96b"
+      "sha1": "7fdbf94dcba75ed86fd77c6c69ceab74a87cedf0"
     },
     {
       "path": "overrides/config/sodium-shadowy-path-blocks-options.json",
@@ -1678,7 +1706,7 @@
     },
     {
       "path": "overrides/config/sound_physics_remastered/sound_rates.properties",
-      "sha1": "d2ca19cfce59f7c6fefeab8bb815aba56deec93a"
+      "sha1": "e8ab872a9ee63cf454f82e7802813e445a64b6e6"
     },
     {
       "path": "overrides/config/sound_physics_remastered/soundphysics.properties",
@@ -1813,6 +1841,10 @@
       "sha1": "51ed6d74ce390b2219a85fb3cfdad19c85039d79"
     },
     {
+      "path": "overrides/config/voicechat/username-cache.json",
+      "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f"
+    },
+    {
       "path": "overrides/config/voicechat/voicechat-client.properties",
       "sha1": "fdc3d51e19e8b9d88049a9d2378ebda180013816"
     },
@@ -1846,7 +1878,7 @@
     },
     {
       "path": "overrides/config/wayfarer-client.toml",
-      "sha1": "f9ea35eec77748f912c7109271ddbe00c71f17a2"
+      "sha1": "bf455983ef05d4bfa2df8819b2de57f0e608892e"
     },
     {
       "path": "overrides/config/wayfarer-common.toml",
@@ -1858,7 +1890,11 @@
     },
     {
       "path": "overrides/config/wayfarer_people.properties",
-      "sha1": "b1c2dd1c140cd956654cbd887f699dcea1ac155f"
+      "sha1": "69630b27df320236a5e1a41bf42668c70d6b679f"
+    },
+    {
+      "path": "overrides/config/wayfarer_resource_packs.txt",
+      "sha1": "f58550b39fb1995ece8947bbea0eb3f074ffccbf"
     },
     {
       "path": "overrides/config/wayfarer_server-common.toml",
@@ -1875,6 +1911,22 @@
     {
       "path": "overrides/config/zipline.json",
       "sha1": "d9a735eddc15d139a9f6a7b6e6380d032634f373"
+    },
+    {
+      "path": "overrides/config/zombat-client.toml",
+      "sha1": "dc2145d81d6f5fa9ec181d4ecda2634a8079ecce"
+    },
+    {
+      "path": "overrides/config/zombat-server.toml",
+      "sha1": "828cb2ea30506f49e030aebcbdbc09d6583a58e8"
+    },
+    {
+      "path": "overrides/data/scholar_loaded_built_in_resource_packs.dat",
+      "sha1": "e0a186a5416918484f697c219701c7f1d4cac2cd"
+    },
+    {
+      "path": "overrides/data/serilum/cache/config/mod_toggles.json",
+      "sha1": "f5c08e1c73cd060baa40f6da5c2c320be3c8ceef"
     },
     {
       "path": "overrides/defaultconfigs/biolith/general.json",
@@ -9366,7 +9418,7 @@
     },
     {
       "path": "overrides/kubejs/data/wayfarer/wayfarer/advancement/progression/campfire.json",
-      "sha1": "d5e84b23b845a76471fba95f8f9add67bb4cee15"
+      "sha1": "8df550e69c5577104c38b5e3be84a36c648c0d4a"
     },
     {
       "path": "overrides/kubejs/data/wayfarer/wayfarer/advancement/progression/coke_coal.json",
@@ -10310,7 +10362,7 @@
     },
     {
       "path": "overrides/mods/wayfarer_extras.jar",
-      "sha1": "f4f3b603634499ecc06f3a7b02d9c8c6c08651dc"
+      "sha1": "e48bc1476f5e124a8e23a0a08e20a765366ff90e"
     },
     {
       "path": "overrides/mods/wayfarermalumfork-1.0.0.jar",
@@ -10322,11 +10374,15 @@
     },
     {
       "path": "overrides/options.txt",
-      "sha1": "e198b1f0a6609d277b4f6af1909a9b1e45a130eb"
+      "sha1": "3cda38e54690a2b4e673e637fe7445f9ae3440bb"
     },
     {
       "path": "overrides/polytone_popup.json",
       "sha1": "5f3cd948d4c7dbc45774e5beeba6fe17b3e51fe4"
+    },
+    {
+      "path": "overrides/resourcepacks/FA+Player-vEA.0.4.1.zip",
+      "sha1": "934b4dae2e864e899e0b0db0db29dce5227c1a0a"
     },
     {
       "path": "overrides/resourcepacks/Probleyes Creatures.zip",

@@ -1,0 +1,17 @@
+{
+	"conduitspreventdrowned": {
+		"collective_list": true,
+		"mod_config": true
+	},
+	"grabbymobs": {
+		"collective_list": true,
+		"mod_config": true
+	},
+	"scaffoldingdropsnearby": {
+		"collective_list": true
+	},
+	"weakerspiderwebs": {
+		"collective_list": true,
+		"mod_config": true
+	}
+}

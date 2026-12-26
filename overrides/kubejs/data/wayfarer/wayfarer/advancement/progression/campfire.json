@@ -8,16 +8,7 @@
     ]
   },
   "dependencies": [
-    {
-      "id": "wayfarer:progression/firestarter",
-      "route": [
-        [
-          88,
-          -104
-        ]
-      ],
-      "type": "advancement"
-    }
+    "wayfarer:progression/firestarter"
   ],
   "description": "Craft and Light a Campfire",
   "steps": {

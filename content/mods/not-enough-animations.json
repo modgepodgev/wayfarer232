@@ -18,6 +18,9 @@
     }
   },
   "dependents": [],
+  "optionalDependents": [
+    "J9McOdzy"
+  ],
   "clientSide": "required",
   "serverSide": "unsupported"
 }
