@@ -1,0 +1,21 @@
+{
+  "title": "Acrid Bomb",
+  "icon": "nomansland:acrid_bomb",
+  "categories": {
+    "wayfarer:technology": [
+      712,
+      512
+    ]
+  },
+  "dependencies": {
+    "type": "any_of",
+    "values": [
+      "wayfarer:technology/gunpowder",
+      {
+        "id": "wayfarer:progression/sulfur",
+        "connection": false,
+        "type": "advancement"
+      }
+    ]
+  }
+}

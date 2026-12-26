@@ -1,0 +1,24 @@
+{
+  "title": "Sticks and Rope",
+  "type": "challenge",
+  "icon": "nomansland:ritual_pick",
+  "categories": {
+    "wayfarer:adventure": [
+      48,
+      -112
+    ]
+  },
+  "dependencies": [
+    {
+      "id": "wayfarer:adventure/find_alchemist_ruins",
+      "route": [
+        [
+          48,
+          -80
+        ]
+      ],
+      "type": "advancement"
+    }
+  ],
+  "description": "Collect every piece of Ancient Bronze Equipment"
+}

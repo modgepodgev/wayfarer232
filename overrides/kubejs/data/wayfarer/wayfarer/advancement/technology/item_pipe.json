@@ -1,0 +1,11 @@
+{
+  "title": "Item Pipes",
+  "icon": "wayfarer:item_pipe",
+  "categories": {
+    "wayfarer:technology": [
+      56,
+      -320
+    ]
+  },
+  "dependencies": "wayfarer:technology/lead"
+}

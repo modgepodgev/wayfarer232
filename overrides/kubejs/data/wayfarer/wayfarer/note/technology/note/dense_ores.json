@@ -1,0 +1,10 @@
+{
+  "text": "Dense Ores found in Veins can be broken multiple times with a Drill for extra yield.",
+  "categories": {
+    "wayfarer:technology": [
+      144,
+      0
+    ]
+  },
+  "dependencies": "wayfarer:technology/drill"
+}

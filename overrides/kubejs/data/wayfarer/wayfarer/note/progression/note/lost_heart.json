@@ -1,0 +1,11 @@
+{
+  "text": "When you die, you permanently lose a heart.\nYou can regain it by finding your corpse and gathering the lingering life within.\nBut perhaps the world might hide yet more ways to regain your life.",
+  "unlocked": false,
+  "categories": {
+    "wayfarer:progression": [
+      -96,
+      -104
+    ]
+  },
+  "dependencies": "wayfarer:progression/death"
+}

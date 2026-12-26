@@ -1,0 +1,33 @@
+{
+  "title": "Concrete Halls",
+  "icon": "minecraft:nether_bricks",
+  "type": "feat",
+  "categories": {
+    "wayfarer:progression": [
+      862,
+      -128
+    ]
+  },
+  "dependencies": "wayfarer:progression/nether",
+  "hidden": true,
+  "description": "Enter a Nether Fortress",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:location",
+          "conditions": {
+            "player": [
+              {
+                "structure": "minecraft:fortress",
+                "condition": "wayfarer:in_structure"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "text": "Animals drop Bones when harvested with a Knife.\nLarger Animals drop especially high amounts.",
+  "categories": {
+    "wayfarer:progression": [
+      48,
+      0
+    ]
+  },
+  "dependencies": "wayfarer:progression/bone_pick"
+}

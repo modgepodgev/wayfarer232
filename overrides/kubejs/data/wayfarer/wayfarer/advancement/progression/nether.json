@@ -1,0 +1,27 @@
+{
+  "title": "One More Red Nightmare",
+  "icon": "minecraft:netherrack",
+  "type": "milestone",
+  "categories": {
+    "wayfarer:progression": [
+      800,
+      -128
+    ]
+  },
+  "dependencies": "wayfarer:progression/rift_sediment",
+  "description": "Restore a Portal and Reach the Nether",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:changed_dimension",
+          "conditions": {
+            "to": "minecraft:the_nether"
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

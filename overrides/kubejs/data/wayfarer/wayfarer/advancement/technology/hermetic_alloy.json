@@ -1,0 +1,15 @@
+{
+  "title": "Hermetic Alloy",
+  "icon": "wayfarer:hermetic_plating",
+  "categories": {
+    "wayfarer:technology": [
+      0,
+      -216
+    ]
+  },
+  "dependencies": {
+    "id": "wayfarer:progression/grume",
+    "connection": false,
+    "type": "advancement"
+  }
+}

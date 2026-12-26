@@ -1,0 +1,12 @@
+{
+  "title": "Thrasher Tooth",
+  "icon": "upgrade_aquatic:thrasher_tooth",
+  "hidden": true,
+  "categories": {
+    "wayfarer:adventure": [
+      678,
+      -5
+    ]
+  },
+  "type": "feat"
+}

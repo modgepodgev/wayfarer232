@@ -1,0 +1,10 @@
+{
+  "text": "When ignited, Rift Sediment\u0027s flames will be drawn\ntowards the closest place where space and time are thinner,\nscarred by an opening tearing through...",
+  "categories": {
+    "wayfarer:progression": [
+      800,
+      -192
+    ]
+  },
+  "dependencies": "wayfarer:progression/nether"
+}

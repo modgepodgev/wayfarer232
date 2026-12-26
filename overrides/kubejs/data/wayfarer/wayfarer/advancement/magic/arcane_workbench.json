@@ -1,0 +1,15 @@
+{
+  "title": "The Golden Age of Sorcery",
+  "icon": "wayfarer:arcane_tome",
+  "categories": {
+    "wayfarer:magic": [
+      90,
+      -156
+    ]
+  },
+  "description": "Craft an Arcane Workbench",
+  "dependencies": [
+    "wayfarer:magic/arcane_prism"
+  ],
+  "type": "milestone"
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "action": "use_item",
+    "item": ["minecraft:fire_charge", "amendments:dragon_charge"],
+    "focus": 2
+  },
+  {
+    "action": "break_block",
+    "block": "nomansland:monster_anchor",
+    "focus": 2
+  }
+]

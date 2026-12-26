@@ -1,0 +1,13 @@
+{
+  "text": "Similar saplings placed next to Fruit Trees have a higher chance of also bearing fruit.",
+  "unlocked": false,
+  "categories": {
+    "wayfarer:husbandry": [
+      0,
+      -79
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/pick_fruit"
+  ]
+}

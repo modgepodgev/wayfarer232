@@ -1,0 +1,58 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made by Farcr",
+	"parent": "wayfarer:item/template_shield",
+	"texture_size": [64, 64],
+	"textures": {
+		"texture": "wayfarer:item/leather_shield"
+	},
+	"elements": [
+		{
+			"from": [7, 5, 8],
+			"to": [9, 11, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [3, 5, 8]},
+			"faces": {
+				"north": {"uv": [1.5, 6, 2, 7.5], "texture": "#texture"},
+				"east": {"uv": [0, 6, 1.5, 7.5], "texture": "#texture"},
+				"south": {"uv": [3.5, 6, 4, 7.5], "texture": "#texture"},
+				"west": {"uv": [2, 6, 3.5, 7.5], "texture": "#texture"},
+				"up": {"uv": [2, 6, 1.5, 4.5], "texture": "#texture"},
+				"down": {"uv": [2.5, 4.5, 2, 6], "texture": "#texture"}
+			}
+		},
+		{
+			"from": [1, 1, 6],
+			"to": [15, 15, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 6]},
+			"faces": {
+				"north": {"uv": [0.5, 0.5, 4, 4], "texture": "#texture"},
+				"east": {"uv": [0, 0.5, 0.5, 4], "texture": "#texture"},
+				"south": {"uv": [4.5, 0.5, 8, 4], "texture": "#texture"},
+				"west": {"uv": [4, 0.5, 4.5, 4], "texture": "#texture"},
+				"up": {"uv": [4, 0.5, 0.5, 0], "texture": "#texture"},
+				"down": {"uv": [7.5, 0, 4, 0.5], "texture": "#texture"}
+			}
+		},
+		{
+			"from": [6, 6, 5],
+			"to": [10, 10, 6],
+			"rotation": {"angle": 0, "axis": "y", "origin": [6, 6, 4]},
+			"faces": {
+				"north": {"uv": [8.25, 0.25, 9.25, 1.25], "texture": "#texture"},
+				"east": {"uv": [8, 0.25, 8.25, 1.25], "texture": "#texture"},
+				"south": {"uv": [9.5, 0.25, 10.5, 1.25], "texture": "#texture"},
+				"west": {"uv": [9.25, 0.25, 9.5, 1.25], "texture": "#texture"},
+				"up": {"uv": [9.25, 0.25, 8.25, 0], "texture": "#texture"},
+				"down": {"uv": [10.25, 0, 9.25, 0.25], "texture": "#texture"}
+			}
+		}
+	],
+	"overrides": [
+        {
+            "predicate": {
+                "blocking": 1
+            },
+            "model": "shieldexp:item/golden_shield_blocking"
+        }
+    ]
+}

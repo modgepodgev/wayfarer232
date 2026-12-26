@@ -1,0 +1,49 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made by Farcr",
+	"texture_size": [64, 64],
+	"gui_light": "front",
+	"overrides": [
+		{"predicate": {"blocking": 1}, "model": "item/shield_blocking"}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [0, -90, 0],
+			"translation": [3, -2.25, 4]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [0, -90, 0],
+			"translation": [3, -2.25, 4]
+		},
+		"firstperson_righthand": {
+			"rotation": [7.76, 1.47, 10.11],
+			"translation": [15, -9.5, -10],
+			"scale": [1.25, 1.25, 1.25]
+		},
+		"firstperson_lefthand": {
+			"rotation": [7.76, 1.47, 10.11],
+			"translation": [15, -9.5, -10],
+			"scale": [1.25, 1.25, 1.25]
+		},
+		"ground": {
+			"rotation": [40.2, -2.18, 15.63],
+			"translation": [-0.75, 2, 2],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"gui": {
+			"rotation": [-164.28, 26.4, -172.52],
+			"scale": [0.625, 0.625, 0.625]
+		},
+		"head": {
+			"translation": [0, 0, -4.25]
+		},
+		"fixed": {
+			"translation": [0, 0, 1.25],
+			"scale": [0.9, 0.9, 0.9]
+		},
+		"on_shelf": {
+			"rotation": [0, 180, 0],
+			"translation": [0, 0, -3.25]
+		}
+	}
+}

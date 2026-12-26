@@ -1,0 +1,21 @@
+{
+  "targets": [
+    "nomansland:chthonic_torch",
+    "nomansland:chthonic_wall_torch",
+    "nomansland:sconce_chthonic_torch",
+    "nomansland:sconce_chthonic_wall_torch",
+    "wayfarer:sconce_chthonic_torch_lever",
+    "nomansland:chthonic_lantern",
+    "nomansland:chthonic_campfire",
+    "nomansland:chthonic_brazier",
+    "nomansland:chthonic_stone_brazier",
+    "nomansland:chthonic_fire",
+    "nomansland:chthonic_light_bulb",
+    "nomansland:chthonic_cage_light_bulb",
+    "nomansland:shaded_chthonic_light_bulb"
+  ],
+  "colored_light": {
+    "color": "#ff4848",
+    "brightness": 1
+  }
+}

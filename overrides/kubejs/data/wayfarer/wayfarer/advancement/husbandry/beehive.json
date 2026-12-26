@@ -1,0 +1,49 @@
+{
+  "title": "Bee MY Guest",
+  "icon": "minecraft:beehive",
+  "categories": {
+    "wayfarer:husbandry": [
+      48,
+      -136
+    ]
+  },
+  "description": "Give Bees a home in your Hive",
+  "dependencies": [
+    "wayfarer:husbandry/bee_nest"
+  ],
+  "type": "achievement",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "moved_in": {
+          "trigger": "wayfarer:bee_entered_hive",
+          "conditions": {
+            "player": [
+              {
+                "predicate": {
+                  "type_specific": {
+                    "stats": [
+                      {
+                        "stat": "minecraft:beehive",
+                        "value": {
+                          "min": 1
+                        },
+                        "type": "minecraft:used"
+                      }
+                    ],
+                    "type": "minecraft:player"
+                  }
+                },
+                "entity": "this",
+                "condition": "minecraft:entity_properties"
+              }
+            ],
+            "block": "minecraft:beehive"
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

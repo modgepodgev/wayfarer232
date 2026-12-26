@@ -1,0 +1,33 @@
+{
+  "title": "A Bone to Pick",
+  "icon": "wayfarer:bone_pick",
+  "description": "Craft your first Pickaxe using Bones",
+  "type": "achievement",
+  "categories": {
+    "wayfarer:progression": [
+      88,
+      0
+    ]
+  },
+  "dependencies": [
+    "wayfarer:progression/flint_tool"
+  ],
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "wayfarer:bone_pick"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Amendments",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "6iTJugQR",
+      "slug": "amendments",
+      "versionId": "f5AlVVcs",
+      "versionNumber": "1.21-2.3.7",
+      "filename": "amendments-1.21-2.3.7-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/6iTJugQR/versions/f5AlVVcs/amendments-1.21-2.3.7-neoforge.jar",
+      "sha1": "33e4f9052ea1110c628a6b16cea73c9934b6a43e",
+      "sha512": "a000319a263b643023a72328f1beed1907e46bae3c0472e9b073b383b03f8c839d23e7540db65ef89a11190c72f81ace5ebc207734569e862b92332dc02e8913",
+      "fileSize": 1257256
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Forever A Child",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "iU6zcrZd",
+      "slug": "forever-a-child",
+      "versionId": "55I7dmZU",
+      "versionNumber": "2.0.1",
+      "filename": "ForeverAChild-neoforge-1.21.1-2.0.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/iU6zcrZd/versions/55I7dmZU/ForeverAChild-neoforge-1.21.1-2.0.1.jar",
+      "sha1": "0c2b369614ea30715c0454ce35292ce001462807",
+      "sha512": "136143126b566658f1bb4ac1ff44bf4a6720a4b608e06f625a889f57d66f69904dcc3893f5e20d763d61f911ca005d547106d4d4f3dbffcac7c28c6c66b64637",
+      "fileSize": 12330
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

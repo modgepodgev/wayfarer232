@@ -1,0 +1,27 @@
+{
+  "title": "Breed",
+  "icon": "minecraft:wheat",
+  "categories": {
+    "wayfarer:husbandry": [
+      216,
+      72
+    ]
+  },
+  "description": "Breed two animals together",
+  "dependencies": [
+    "wayfarer:husbandry/plant_seed"
+  ],
+  "steps": [
+    {
+      "type": "single",
+      "trigger": {
+        "type": "criteria",
+        "criteria": {
+          "bred": {
+            "trigger": "minecraft:bred_animals"
+          }
+        }
+      }
+    }
+  ]
+}

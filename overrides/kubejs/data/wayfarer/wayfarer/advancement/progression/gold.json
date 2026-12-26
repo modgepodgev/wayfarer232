@@ -1,0 +1,40 @@
+{
+  "title": "Sacred Metallurgy I",
+  "icon": "minecraft:gold_ingot",
+  "type": "achievement",
+  "categories": {
+    "wayfarer:progression": [
+      560,
+      -80
+    ],
+    "wayfarer:magic": [
+      56,
+      56
+    ]
+  },
+  "dependencies": {
+    "values": [
+      "wayfarer:progression/blast_furnace"
+    ],
+    "type": "any_of"
+  },
+  "description": "Obtain Gold, the sunsoaked metal of health and body.",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "minecraft:gold_ingot"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

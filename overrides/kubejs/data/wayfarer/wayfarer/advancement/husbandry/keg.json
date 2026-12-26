@@ -1,0 +1,41 @@
+{
+  "title": "",
+  "icon": "brewinandchewin:keg",
+  "categories": {
+    "wayfarer:husbandry": [
+      -48,
+      96
+    ]
+  },
+  "dependencies": [
+    {
+      "id": "wayfarer:progression/iron",
+      "connection": false,
+      "type": "advancement"
+    },
+    {
+      "id": "wayfarer:progression/wax",
+      "connection": false,
+      "type": "advancement"
+    }
+  ],
+  "description": "Craft a Keg to mix a variety of drinks",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "keg": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "brewinandchewin:keg"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

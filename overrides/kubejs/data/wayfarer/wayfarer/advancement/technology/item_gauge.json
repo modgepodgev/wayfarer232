@@ -1,0 +1,11 @@
+{
+  "title": "Item Gauge",
+  "icon": "wayfarer:item_gauge",
+  "categories": {
+    "wayfarer:technology": [
+      56,
+      -272
+    ]
+  },
+  "dependencies": "wayfarer:technology/lead"
+}

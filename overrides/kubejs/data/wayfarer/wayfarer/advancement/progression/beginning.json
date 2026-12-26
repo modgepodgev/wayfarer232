@@ -1,0 +1,26 @@
+{
+  "title": "Poor Unfortunate Soul",
+  "icon": "minecraft:wither_rose",
+  "categories": {
+    "wayfarer:progression": [
+      -96,
+      0
+    ]
+  },
+  "type": "challenge",
+  "description": "Wake up",
+  "toast": false,
+  "steps": [
+    {
+      "type": "single",
+      "trigger": {
+        "type": "criteria",
+        "criteria": {
+          "done": {
+            "trigger": "minecraft:tick"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "text": "Smelt or alloy your primitive ores in a Crucible, placed on a Campfire.",
+  "categories": {
+    "wayfarer:progression": [
+      288,
+      0
+    ]
+  },
+  "dependencies": "wayfarer:progression/bronze"
+}

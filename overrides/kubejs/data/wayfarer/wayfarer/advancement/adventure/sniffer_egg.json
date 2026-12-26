@@ -1,0 +1,13 @@
+{
+  "title": "Sniffer Egg",
+  "icon": "minecraft:sniffer_egg",
+  "categories": {
+    "wayfarer:adventure": [
+      638,
+      -5
+    ]
+  },
+  "description": "Unearth an ancient egg.",
+  "hidden": true,
+  "type": "feat"
+}

@@ -1,0 +1,25 @@
+{
+  "title": "A Complete Catalogue",
+  "icon": "minecraft:cod",
+  "categories": {
+    "wayfarer:husbandry": [
+      -152,
+      -32
+    ]
+  },
+  "description": "Tame every Cat variant",
+  "dependencies": [
+    "wayfarer:husbandry/tame"
+  ],
+  "type": "challenge",
+  "steps": [
+    {
+      "type": "counter",
+      "source": {
+        "type": "tracked",
+        "set": "tamed_cats",
+        "tag": "wayfarer:tameable_cats"
+      }
+    }
+  ]
+}

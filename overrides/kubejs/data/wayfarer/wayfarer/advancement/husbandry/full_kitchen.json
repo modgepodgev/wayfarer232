@@ -1,0 +1,34 @@
+{
+  "title": "Full Kitchen",
+  "icon": "farmersdelight:stove",
+  "categories": {
+    "wayfarer:husbandry": [
+      0,
+      136
+    ]
+  },
+  "type": "milestone",
+  "description": "Craft a full kitchen",
+  "dependencies": [
+    "wayfarer:progression/cooking_pot",
+    "wayfarer:husbandry/tap",
+    {
+      "id": "wayfarer:husbandry/keg",
+      "route": [
+        [
+          0,
+          96
+        ]
+      ],
+      "type": "advancement"
+    }
+  ],
+  "steps": {
+    "source": {
+      "set": "placed",
+      "tag": "wayfarer:kitchen",
+      "type": "tracked"
+    },
+    "type": "counter"
+  }
+}

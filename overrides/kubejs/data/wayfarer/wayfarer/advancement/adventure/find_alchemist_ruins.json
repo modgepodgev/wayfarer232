@@ -1,0 +1,10 @@
+{
+  "title": "Old Stories",
+  "icon": "nomansland:ancestral_effigy",
+  "categories": {
+    "wayfarer:adventure": [
+      24,
+      -64
+    ]
+  }
+}

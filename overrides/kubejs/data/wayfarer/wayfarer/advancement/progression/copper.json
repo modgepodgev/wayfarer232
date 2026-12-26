@@ -1,0 +1,38 @@
+{
+  "title": "First Metals",
+  "icon": "minecraft:raw_copper",
+  "categories": {
+    "wayfarer:progression": [
+      200,
+      48
+    ]
+  },
+  "dependencies": {
+    "values": [
+      "wayfarer:progression/bone_pick"
+    ],
+    "type": "any_of"
+  },
+  "description": "Find some Copper",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": [
+                  "minecraft:raw_copper",
+                  "minecraft:copper_ingot"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

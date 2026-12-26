@@ -1,0 +1,23 @@
+{
+  "name": "Upgrade Aquatic",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "gTuTFFyz",
+      "slug": "upgrade-aquatic",
+      "versionId": "WSny7eTA",
+      "versionNumber": "7.0.4",
+      "filename": "upgrade_aquatic-1.21.1-7.0.4.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/gTuTFFyz/versions/WSny7eTA/upgrade_aquatic-1.21.1-7.0.4.jar",
+      "sha1": "c69db34c087805f68c38980a609b29c088cef7c7",
+      "sha512": "1c34a7e4eb82b413152b3828b3df731f2f093d8a40be6a7f594d722766a17d554777d8e49ac94c87ca98ea549be479ca0af20470130ab3a2dbe03fa26672375d",
+      "fileSize": 4975244
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

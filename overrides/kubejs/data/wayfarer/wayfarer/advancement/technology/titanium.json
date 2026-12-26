@@ -1,0 +1,16 @@
+{
+  "title": "Titanium",
+  "icon": "caverns_and_chasms:raw_tin",
+  "type": "milestone",
+  "categories": {
+    "wayfarer:technology": [
+      160,
+      176
+    ]
+  },
+  "dependencies": {
+    "id": "wayfarer:progression/iron",
+    "connection": false,
+    "type": "advancement"
+  }
+}

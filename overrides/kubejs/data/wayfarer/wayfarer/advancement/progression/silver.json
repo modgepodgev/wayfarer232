@@ -1,0 +1,50 @@
+{
+  "title": "Sacred Metallurgy II",
+  "icon": "wayfarer:silver_ingot",
+  "type": "achievement",
+  "categories": {
+    "wayfarer:progression": [
+      616,
+      -80
+    ],
+    "wayfarer:magic": [
+      120,
+      56
+    ]
+  },
+  "dependencies": {
+    "values": [
+      "wayfarer:progression/blast_furnace",
+      {
+        "id": "wayfarer:progression/brewing_stand",
+        "route": [
+          [
+            672,
+            -80
+          ]
+        ],
+        "type": "advancement"
+      }
+    ],
+    "type": "any_of"
+  },
+  "description": "Obtain Silver, the moonlit metal of purity and spirit.",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "wayfarer:silver_ingot"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

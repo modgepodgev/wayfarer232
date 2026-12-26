@@ -1,0 +1,28 @@
+{
+  "title": "You Died",
+  "icon": "minecraft:skeleton_skull",
+  "type": "feat",
+  "categories": {
+    "wayfarer:progression": [
+      -96,
+      -72
+    ]
+  },
+  "hidden": true,
+  "dependencies": [
+    "wayfarer:progression/beginning"
+  ],
+  "steps": [
+    {
+      "type": "single",
+      "trigger": {
+        "type": "criteria",
+        "criteria": {
+          "respawned": {
+            "trigger": "wayfarer:respawned"
+          }
+        }
+      }
+    }
+  ]
+}

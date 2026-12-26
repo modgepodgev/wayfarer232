@@ -1,0 +1,38 @@
+{
+  "title": "Primitive Alchemy",
+  "icon": "wayfarer:bronze_ingot",
+  "type": "milestone",
+  "categories": {
+    "wayfarer:progression": [
+      312,
+      0
+    ]
+  },
+  "dependencies": {
+    "values": [
+      "wayfarer:progression/tin",
+      "wayfarer:progression/copper",
+      "wayfarer:progression/campfire"
+    ],
+    "type": "any_of"
+  },
+  "description": "Alloy Tin and Copper into Bronze",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "wayfarer:bronze_ingot"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

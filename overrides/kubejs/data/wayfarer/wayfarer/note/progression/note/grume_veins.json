@@ -1,0 +1,12 @@
+{
+  "text": "Large Cylindrite veins generate close to the Nether\u0027s Roof, containing Grume.",
+  "categories": {
+    "wayfarer:progression": [
+      776,
+      -40
+    ]
+  },
+  "dependencies": [
+    "wayfarer:progression/grume"
+  ]
+}

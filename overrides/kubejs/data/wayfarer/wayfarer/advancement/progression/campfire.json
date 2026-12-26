@@ -1,0 +1,111 @@
+{
+  "title": "Bonfire Lit",
+  "icon": "minecraft:campfire",
+  "categories": {
+    "wayfarer:progression": [
+      200,
+      -104
+    ]
+  },
+  "dependencies": [
+    {
+      "id": "wayfarer:progression/firestarter",
+      "route": [
+        [
+          88,
+          -104
+        ]
+      ],
+      "type": "advancement"
+    }
+  ],
+  "description": "Craft and Light a Campfire",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "placed": {
+          "trigger": "minecraft:placed_block",
+          "conditions": {
+            "location": [
+              {
+                "predicate": {
+                  "block": {
+                    "blocks": [
+                      "minecraft:campfire",
+                      "minecraft:soul_campfire",
+                      "wayfarer:rift_campfire",
+                      "wayfarer:flux_campfire",
+                      "nomansland:chthonic_campfire"
+                    ],
+                    "state": {
+                      "lit": "true"
+                    }
+                  }
+                },
+                "condition": "minecraft:location_check"
+              }
+            ]
+          }
+        },
+        "lit": {
+          "trigger": "minecraft:item_used_on_block",
+          "conditions": {
+            "location": [
+              {
+                "predicate": {
+                  "block": {
+                    "blocks": [
+                      "minecraft:campfire",
+                      "minecraft:soul_campfire",
+                      "wayfarer:rift_campfire",
+                      "wayfarer:flux_campfire",
+                      "nomansland:chthonic_campfire"
+                    ],
+                    "state": {
+                      "lit": "true"
+                    }
+                  }
+                },
+                "condition": "minecraft:location_check"
+              },
+              {
+                "terms": [
+                  {
+                    "predicate": {
+                      "items": [
+                        "minecraft:flint_and_steel",
+                        "minecraft:fire_charge"
+                      ]
+                    },
+                    "condition": "minecraft:match_tool"
+                  },
+                  {
+                    "predicate": {
+                      "items": "#c:tools/igniter"
+                    },
+                    "condition": "minecraft:match_tool"
+                  },
+                  {
+                    "predicate": {
+                      "items": "#nomansland:firestarters"
+                    },
+                    "condition": "minecraft:match_tool"
+                  }
+                ],
+                "condition": "minecraft:any_of"
+              }
+            ]
+          }
+        }
+      },
+      "requirements": [
+        [
+          "placed",
+          "lit"
+        ]
+      ],
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "It Spreads",
+  "icon": "minecraft:sculk_catalyst",
+  "categories": {
+    "wayfarer:combat": [
+      109,
+      42
+    ]
+  },
+  "description": "Kill a mob near Sculk.",
+  "type": "feat"
+}

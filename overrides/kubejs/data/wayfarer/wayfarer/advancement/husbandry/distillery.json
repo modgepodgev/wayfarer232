@@ -1,0 +1,39 @@
+{
+  "title": "Distillery",
+  "icon": "brewinandchewin:distillery",
+  "categories": {
+    "wayfarer:husbandry": [
+      -96,
+      120
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/keg"
+  ],
+  "type": "achievement",
+  "steps": [
+    {
+      "type": "single",
+      "trigger": {
+        "type": "criteria",
+        "criteria": {
+          "placed": {
+            "trigger": "placed_block",
+            "conditions": {
+              "location": [
+                {
+                  "condition": "location_check",
+                  "predicate": {
+                    "block": {
+                      "blocks": "brewinandchewin:distillery"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

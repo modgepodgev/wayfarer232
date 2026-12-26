@@ -1,0 +1,41 @@
+{
+  "title": "Carbon Copy",
+  "icon": "wayfarer:coke_coal",
+  "type": "achievement",
+  "categories": {
+    "wayfarer:progression": [
+      736,
+      -48
+    ]
+  },
+  "dependencies": {
+    "values": [
+      "wayfarer:progression/phlogiston",
+      {
+        "id": "wayfarer:progression/blast_furnace",
+        "connection": false,
+        "type": "advancement"
+      }
+    ],
+    "type": "any_of"
+  },
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "wayfarer:coke_coal"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  },
+  "description": "Make Coke Coal in a Blast Furnace"
+}

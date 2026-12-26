@@ -1,0 +1,12 @@
+{
+  "text": "Wine can be aged with distillates in an Aging Cask.\nEvery type of Wine has unique aging properties.",
+  "categories": {
+    "wayfarer:husbandry": [
+      -136,
+      152
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/aged_wine"
+  ]
+}

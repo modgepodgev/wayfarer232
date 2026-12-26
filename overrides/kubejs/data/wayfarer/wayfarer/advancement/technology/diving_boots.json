@@ -1,0 +1,11 @@
+{
+  "title": "Diving Boots",
+  "icon": "create:copper_diving_boots",
+  "categories": {
+    "wayfarer:technology": [
+      944,
+      409
+    ]
+  },
+  "dependencies": "wayfarer:technology/diving_helmet"
+}

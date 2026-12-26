@@ -1,0 +1,46 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made by Farcr",
+	"texture_size": [64, 64],
+	"gui_light": "front",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [37.21, -47.34, 44.21],
+			"translation": [2.5, -0.5, 1.25]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [37.21, -47.34, 44.21],
+			"translation": [2.5, -0.5, 1.25]
+		},
+		"firstperson_righthand": {
+			"rotation": [7.06, 3.55, 26.31],
+			"translation": [8.5, -1.5, -8],
+			"scale": [1.25, 1.25, 1.25]
+		},
+		"firstperson_lefthand": {
+			"rotation": [7.06, 3.55, 26.31],
+			"translation": [8.5, -1.5, -8],
+			"scale": [1.25, 1.25, 1.25]
+		},
+		"ground": {
+			"rotation": [40.2, -2.18, 15.63],
+			"translation": [-0.75, 2, 2],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"gui": {
+			"rotation": [-164.28, 26.4, -172.52],
+			"scale": [0.625, 0.625, 0.625]
+		},
+		"head": {
+			"translation": [0, 0, -4.25]
+		},
+		"fixed": {
+			"translation": [0, 0, 1.25],
+			"scale": [0.9, 0.9, 0.9]
+		},
+		"on_shelf": {
+			"rotation": [0, -180, 0],
+			"translation": [0, 0, -3.25]
+		}
+	}
+}

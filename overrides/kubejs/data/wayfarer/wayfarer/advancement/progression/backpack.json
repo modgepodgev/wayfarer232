@@ -1,0 +1,60 @@
+{
+  "title": "Room For More",
+  "icon": "wayward:backpack",
+  "categories": {
+    "wayfarer:progression": [
+      645,
+      72
+    ]
+  },
+  "dependencies": [
+    {
+      "id": "wayfarer:progression/steel",
+      "route": [
+        [
+          736,
+          72
+        ]
+      ],
+      "type": "advancement"
+    },
+    {
+      "id": "wayfarer:progression/bundle",
+      "route": [
+        [
+          589,
+          72
+        ]
+      ],
+      "type": "advancement"
+    }
+  ],
+  "type": "achievement",
+  "description": "Craft and Wear a Backpack, doubling your inventory\u0027s storage",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "worn": {
+          "trigger": "minecraft:tick",
+          "conditions": {
+            "player": [
+              {
+                "predicate": {
+                  "equipment": {
+                    "chest": {
+                      "items": "wayward:backpack"
+                    }
+                  }
+                },
+                "entity": "this",
+                "condition": "minecraft:entity_properties"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

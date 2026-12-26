@@ -1,0 +1,13 @@
+{
+  "categories": {
+    "wayfarer:progression": [
+      520,
+      -176
+    ]
+  },
+  "text": "A compass will receive visible interference when near an iron vein, useful while caving!",
+  "dependencies": [
+    "wayfarer:progression/compass"
+  ],
+  "unlocked": false
+}

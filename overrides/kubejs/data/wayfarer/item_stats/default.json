@@ -1,0 +1,426 @@
+[
+  {
+    "items": "wayfarer:stormtuning_fork",
+    "damage": {
+      "lightning": 2.5
+    }
+  },
+  {
+    "items": "minecraft:diamond_helmet",
+    "resistances": {
+      "arcane": 1,
+      "alchemical": 2,
+      "fire": 3
+    }
+  },
+  {
+    "items": "minecraft:diamond_chestplate",
+    "resistances": {
+      "arcane": 3,
+      "alchemical": 4,
+      "fire": 5
+    }
+  },
+  {
+    "items": "minecraft:diamond_leggings",
+    "resistances": {
+      "arcane": 2,
+      "alchemical": 3,
+      "fire": 4
+    }
+  },
+  {
+    "items": "minecraft:diamond_boots",
+    "resistances": {
+      "arcane": 1,
+      "alchemical": 2,
+      "fire": 3
+    }
+  },
+  {
+    "items": "minecraft:iron_helmet",
+    "resistances": {
+      "alchemical": 1,
+      "fire": 1
+    }
+  },
+  {
+    "items": "minecraft:iron_chestplate",
+    "resistances": {
+      "arcane": 1,
+      "alchemical": 3,
+      "fire": 3
+    }
+  },
+  {
+    "items": "minecraft:iron_leggings",
+    "resistances": {
+      "arcane": 1,
+      "alchemical": 2,
+      "fire": 2
+    }
+  },
+  {
+    "items": "minecraft:iron_boots",
+    "resistances": {
+      "alchemical": 1,
+      "fire": 1
+    }
+  },
+  {
+    "items": "minecraft:chainmail_helmet",
+    "resistances": {
+      "alchemical": 1,
+      "fire": 1
+    }
+  },
+  {
+    "items": "minecraft:chainmail_chestplate",
+    "resistances": {
+      "alchemical": 3,
+      "fire": 3
+    }
+  },
+  {
+    "items": "minecraft:chainmail_leggings",
+    "resistances": {
+      "alchemical": 2,
+      "fire": 2
+    }
+  },
+  {
+    "items": "minecraft:chainmail_boots",
+    "resistances": {
+      "alchemical": 1,
+      "fire": 1
+    }
+  },
+  {
+    "items": "minecraft:golden_helmet",
+    "resistances": {
+      "arcane": 4,
+      "alchemical": 1
+    }
+  },
+  {
+    "items": "minecraft:golden_chestplate",
+    "resistances": {
+      "arcane": 6,
+      "alchemical": 3
+    }
+  },
+  {
+    "items": "minecraft:golden_leggings",
+    "resistances": {
+      "arcane": 5,
+      "alchemical": 2
+    }
+  },
+  {
+    "items": "minecraft:golden_boots",
+    "resistances": {
+      "arcane": 3,
+      "alchemical": 1
+    }
+  },
+  {
+    "items": "caverns_and_chasms:cowl",
+    "resistances": {
+      "arcane": 1,
+      "alchemical": 3,
+      "lightning": 1
+    }
+  },
+  {
+    "items": "minecraft:leather_helmet",
+    "resistances": {
+      "arcane": 2,
+      "alchemical": 2,
+      "lightning": 1
+    }
+  },
+  {
+    "items": "minecraft:leather_chestplate",
+    "resistances": {
+      "arcane": 3,
+      "alchemical": 4,
+      "lightning": 2
+    }
+  },
+  {
+    "items": "minecraft:leather_leggings",
+    "resistances": {
+      "arcane": 2,
+      "alchemical": 3,
+      "lightning": 2
+    }
+  },
+  {
+    "items": "minecraft:leather_boots",
+    "resistances": {
+      "arcane": 1,
+      "alchemical": 2,
+      "lightning": 1
+    }
+  },
+  {
+    "items": "wayfarer:raw_hide_helmet",
+    "resistances": {
+      "arcane": 2,
+      "lightning": 1
+    }
+  },
+  {
+    "items": "wayfarer:raw_hide_chestplate",
+    "resistances": {
+      "arcane": 2,
+      "lightning": 1
+    }
+  },
+  {
+    "items": "wayfarer:raw_hide_leggings",
+    "resistances": {
+      "arcane": 2,
+      "lightning": 1
+    }
+  },
+  {
+    "items": "wayfarer:briar_helmet",
+    "resistances": {
+      "arcane": 4,
+      "alchemical": 2,
+      "fire": 1
+    }
+  },
+  {
+    "items": "wayfarer:briar_chestplate",
+    "resistances": {
+      "arcane": 6,
+      "alchemical": 4,
+      "fire": 2
+    }
+  },
+  {
+    "items": "wayfarer:briar_leggings",
+    "resistances": {
+      "arcane": 5,
+      "alchemical": 3,
+      "fire": 2
+    }
+  },
+  {
+    "items": "wayfarer:beekeeper_boots",
+    "resistances": {
+      "alchemical": 2,
+      "lightning": 1
+    }
+  },
+  {
+    "items": "create:backtank",
+    "resistances": {
+      "alchemical": 2,
+      "fire": 1
+    }
+  },
+  {
+    "items": "create:diving_helmet",
+    "resistances": {
+      "alchemical": 6,
+      "fire": 2
+    }
+  },
+  {
+    "items": "create:diving_boots",
+    "resistances": {
+      "alchemical": 4,
+      "lightning": 4,
+      "fire": 2
+    }
+  },
+  {
+    "items": "nomansland:gas_mask",
+    "resistances": {
+      "arcane": 2,
+      "alchemical": 6,
+      "lightning": 1
+    }
+  },
+  {
+    "items": "nomansland:ancient_bronze_mask",
+    "resistances": {
+      "arcane": 3,
+      "alchemical": 5,
+      "lightning": 1
+    }
+  },
+  {
+    "items": "goated:barbaric_helmet",
+    "resistances": {
+      "fire": 2,
+      "alchemical": 2,
+      "lightning": 1
+    }
+  },
+  {
+    "items": "nomansland:tortoise_shell",
+    "resistances": {
+      "arcane": 2,
+      "fire": 2,
+      "alchemical": 8,
+      "lightning": 4
+    }
+  },
+  {
+    "items": "minecraft:mining_helmet",
+    "resistances": {
+      "alchemical": 1,
+      "fire": 2
+    }
+  },
+  {
+    "items": "aeronautics:aviator_goggles",
+    "resistances": {
+      "arcane": 1
+    }
+  },
+  {
+    "items": "create:goggles",
+    "resistances": {
+      "arcane": 2
+    }
+  },
+  {
+    "items": "nirvana:deerstalker",
+    "resistances": {
+      "lightning": 2
+    }
+  },
+  {
+    "items": "#wayfarer:silver_tools",
+    "damage": {
+      "arcane": {
+        "amount": 4,
+        "target": "#minecraft:undead"
+      }
+    }
+  },
+  {
+    "items": "wayfarer:cleansing_arrow",
+    "damage": {
+      "arcane": {
+        "amount": 6,
+        "target": "#minecraft:undead"
+      }
+    },
+    "on_hit": {
+      "effect": {
+        "id": "minecraft:slowness",
+        "duration": 100,
+        "amplifier": 1
+      },
+      "target": "#minecraft:undead"
+    }
+  },
+  {
+    "items": "wayfarer:wilted_greatsword",
+    "on_hit": {
+      "effect": {
+        "id": "minecraft:wither",
+        "duration": 100
+      }
+    }
+  },
+  {
+    "items": "wayfarer:smoldering_smithing_hammer",
+    "damage": {
+      "fire": 6.5
+    }
+  },
+  {
+    "items": "wayfarer:leyden_gauntlet",
+    "damage": {
+      "lightning": 3
+    }
+  },
+  {
+    "items": "wayfarer:warp_gauntlet",
+    "damage": {
+      "arcane": 1
+    }
+  },
+  {
+    "items": "wayfarer:moonlight_greatsword",
+    "damage": {
+      "arcane": 5.5
+    }
+  },
+  {
+    "items": "wayfarer:malachite_swordspear",
+    "damage": {
+      "alchemical": 5.5
+    },
+    "on_hit": {
+      "effect": {
+        "id": "minecraft:weakness",
+        "duration": 400
+      }
+    }
+  },
+  {
+    "items": [
+      "wayfarer:briar_helmet",
+      "wayfarer:briar_chestplate",
+      "wayfarer:briar_leggings",
+      "wayfarer:briar_boots"
+    ],
+    "attributes": {
+      "viriditas:thorns": 1
+    }
+  },
+  {
+    "items": [
+      "minecraft:netherite_helmet",
+      "minecraft:netherite_chestplate",
+      "minecraft:netherite_leggings",
+      "minecraft:netherite_boots"
+    ],
+    "resistances": {
+      "viriditas:blast_resistance": "16%"
+    }
+  },
+  {
+    "items": "minecraft:golden_horse_armor",
+    "slot": "body",
+    "resistances": {
+      "arcane": 6
+    }
+  },
+  {
+    "items": "caverns_and_chasms:netherite_horse_armor",
+    "slot": "body",
+    "resistances": {
+      "fire": 4,
+      "viriditas:blast_resistance": "16%"
+    }
+  },
+  {
+    "items": "minecraft:mace",
+    "attributes": {
+      "minecraft:generic.attack_damage": 3
+    }
+  },
+  {
+    "items": "minecraft:mace",
+    "replace": true,
+    "attributes": {
+      "minecraft:generic.attack_speed": -3.2,
+      "minecraft:generic.attack_knockback": 1
+    }
+  },
+  {
+    "items": "newworld:ancient_mattock",
+    "attributes": {
+      "minecraft:generic.attack_knockback": 1
+    }
+  }
+]

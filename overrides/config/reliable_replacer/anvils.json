@@ -1,0 +1,22 @@
+[
+  {
+    "inputs": [
+      "minecraft:chipped_anvil"
+    ],
+    "output": "wayfarer:anvil",
+    "keep_states": true,
+    "output_state_properties": {
+      "damage": "1"
+    }
+  },
+  {
+    "inputs": [
+      "minecraft:damaged_anvil"
+    ],
+    "output": "wayfarer:anvil",
+    "keep_states": true,
+    "output_state_properties": {
+      "damage": "2"
+    }
+  }
+]

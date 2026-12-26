@@ -1,0 +1,30 @@
+{
+  "title": "Burn the Boats",
+  "icon": "wayfarer:rift_sediment",
+  "categories": {
+    "wayfarer:progression": [
+      800,
+      -224
+    ]
+  },
+  "hidden": true,
+  "description": "Obtain Rift Sediment, a trace of passage from another plane.",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "wayfarer:rift_sediment"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

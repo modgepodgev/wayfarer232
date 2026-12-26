@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "caverns_and_chasms:magenta_sparkler"
+  ],
+  "colored_light": {
+    "color": "#f05ede",
+    "brightness": 0.8
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Green Thumb",
+  "icon": "minecraft:bone_meal",
+  "categories": {
+    "wayfarer:husbandry": [
+      216,
+      -40
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/plant_seed"
+  ],
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "fertilized": {
+          "trigger": "minecraft:item_used_on_block",
+          "conditions": {
+            "location": [
+              {
+                "predicate": {
+                  "block": {
+                    "blocks": "#minecraft:crops"
+                  }
+                },
+                "condition": "minecraft:location_check"
+              },
+              {
+                "predicate": {
+                  "items": "minecraft:bone_meal"
+                },
+                "condition": "minecraft:match_tool"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

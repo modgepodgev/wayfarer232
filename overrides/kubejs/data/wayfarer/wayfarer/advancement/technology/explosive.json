@@ -1,0 +1,11 @@
+{
+  "title": "Explosive",
+  "icon": "nomansland:explosive",
+  "categories": {
+    "wayfarer:technology": [
+      712,
+      464
+    ]
+  },
+  "dependencies": "wayfarer:technology/gunpowder"
+}

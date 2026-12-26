@@ -1,0 +1,16 @@
+{
+  "title": "Firebomb",
+  "icon": "nomansland:firebomb",
+  "categories": {
+    "wayfarer:technology": [
+      712,
+      416
+    ]
+  },
+  "dependencies": {
+    "type": "any_of",
+    "values": [
+      "wayfarer:technology/gunpowder"
+    ]
+  }
+}

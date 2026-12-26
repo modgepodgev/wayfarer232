@@ -1,0 +1,10 @@
+{
+  "text": "Many stone types populate the world.\n\nDeepslate replaces Stone deep underground.\nTuff is found in clusters underground.\nGranite and Diorite are commonly found together in large strata veins.",
+  "categories": {
+    "wayfarer:progression": [
+      88,
+      48
+    ]
+  },
+  "dependencies": "wayfarer:progression/sturdy_mineral"
+}

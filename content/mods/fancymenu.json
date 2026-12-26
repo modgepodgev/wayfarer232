@@ -1,0 +1,23 @@
+{
+  "name": "FancyMenu",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Wq5SjeWM",
+      "slug": "fancymenu",
+      "versionId": "5tFSgsvL",
+      "versionNumber": "3.11.2-1.21.1-neoforge",
+      "filename": "fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/5tFSgsvL/fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
+      "sha1": "9433f75ff1e4f78d92167c449e814a3435aa11eb",
+      "sha512": "f4ad974bbe681c64af221e8f59e8390ba509315af4cb2d6b558cc6d1452879f8214baa9e9b8d3e8d33a31da19d1777c07bd77d5b0c273c9b68554999c0671c72",
+      "fileSize": 37876692
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "optional"
+}

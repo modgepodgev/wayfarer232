@@ -1,0 +1,14 @@
+{
+  "title": "Hot Air",
+  "icon": "aeronautics:white_envelope",
+  "categories": {
+    "wayfarer:technology": [
+      56,
+      176
+    ]
+  },
+  "dependencies": [
+    "wayfarer:technology/burner",
+    "wayfarer:technology/assembler"
+  ]
+}

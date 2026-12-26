@@ -1,0 +1,31 @@
+{
+  "title": "Harnessed Logos III",
+  "icon": "wayfarer:blast_furnace",
+  "type": "achievement",
+  "categories": {
+    "wayfarer:progression": [
+      589,
+      0
+    ]
+  },
+  "dependencies": "wayfarer:progression/iron",
+  "description": "Craft a Blast Furnace, to perfect the transmutation of matter within a chamber of pure heat",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "wayfarer:blast_furnace"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

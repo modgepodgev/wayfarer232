@@ -1,0 +1,29 @@
+{
+  "title": "Masterwork",
+  "type": "feat",
+  "icon": "minecraft:iron_sword",
+  "categories": {
+    "wayfarer:progression": [
+      440,
+      48
+    ]
+  },
+  "dependencies": "wayfarer:progression/upgrade_tool",
+  "description": "Upgrade an Item to its maximum level [+III]",
+  "steps": [
+    {
+      "type": "single",
+      "trigger": {
+        "type": "criteria",
+        "criteria": {
+          "upgraded": {
+            "trigger": "wayfarer:upgraded_item",
+            "conditions": {
+              "level": 3
+            }
+          }
+        }
+      }
+    }
+  ]
+}

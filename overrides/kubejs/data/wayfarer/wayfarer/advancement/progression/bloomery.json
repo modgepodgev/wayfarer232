@@ -1,0 +1,40 @@
+{
+  "title": "Harnessed Logos II",
+  "icon": "wayfarer:bloomery",
+  "categories": {
+    "wayfarer:progression": [
+      440,
+      0
+    ]
+  },
+  "dependencies": {
+    "values": [
+      {
+        "id": "wayfarer:progression/furnace",
+        "connection": false,
+        "type": "advancement"
+      },
+      "wayfarer:progression/bronze"
+    ],
+    "type": "any_of"
+  },
+  "description": "Smelt Iron in a Bloomery, gathering Iron Bloom;",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "wayfarer:iron_bloom"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

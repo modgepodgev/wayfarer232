@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wayfarer:block/globe_stand_antique"
+    },
+    "facing=east": {
+      "model": "wayfarer:block/globe_stand_antique",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "wayfarer:block/globe_stand_antique",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wayfarer:block/globe_stand_antique",
+      "y": 270
+    }
+  }
+}

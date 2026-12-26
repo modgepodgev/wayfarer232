@@ -1,0 +1,32 @@
+{
+  "title": "Essence of the Essence",
+  "icon": "minecraft:blaze_powder",
+  "categories": {
+    "wayfarer:progression": [
+      736,
+      -96
+    ]
+  },
+  "dependencies": [
+    "wayfarer:progression/nether"
+  ],
+  "description": "Obtain Phlogiston from the Nether\u0027s fiery depths",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "minecraft:blaze_powder"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Timeless Substances",
+  "icon": "wayfarer:wax",
+  "categories": {
+    "wayfarer:progression": [
+      448,
+      136
+    ]
+  },
+  "dependencies": {
+    "id": "wayfarer:progression/flint_tool",
+    "connection": false,
+    "type": "advancement"
+  },
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "wayfarer:wax"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  },
+  "description": "Obtain Wax from a Pig or cooking a Honeycomb"
+}

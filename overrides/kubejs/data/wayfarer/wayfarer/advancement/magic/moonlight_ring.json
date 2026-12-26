@@ -1,0 +1,13 @@
+{
+  "title": "Moonlight Ring",
+  "icon": "wayfarer:moonlight_ring",
+  "categories": {
+    "wayfarer:magic": [
+      120,
+      86
+    ]
+  },
+  "dependencies": [
+    "wayfarer:progression/silver"
+  ]
+}

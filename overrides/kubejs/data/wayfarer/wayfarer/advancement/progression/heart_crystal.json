@@ -1,0 +1,31 @@
+{
+  "title": "Change of Heart",
+  "icon": "wayfarer:heart_crystal",
+  "type": "achievement",
+  "categories": {
+    "wayfarer:progression": [
+      -96,
+      -224
+    ]
+  },
+  "dependencies": "wayfarer:progression/lifegem",
+  "description": "Restore your lost vitality by consuming a Heart Crystal",
+  "steps": [
+    {
+      "type": "single",
+      "trigger": {
+        "type": "criteria",
+        "criteria": {
+          "done": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+              "item": {
+                "items": "wayfarer:heart_crystal"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

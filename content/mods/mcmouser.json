@@ -1,0 +1,23 @@
+{
+  "name": "McMouser",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "aXReRvgU",
+      "slug": "mcmouser",
+      "versionId": "Gb0f41Fx",
+      "versionNumber": "1.21-neoforge-1.0.1",
+      "filename": "mcmouser-1.21-neoforge-1.0.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/aXReRvgU/versions/Gb0f41Fx/mcmouser-1.21-neoforge-1.0.1.jar",
+      "sha1": "66358ff8bb2dc2b06abb79a54b51a415e5365d1d",
+      "sha512": "6c46a1a40f6f32c58a9145ad4d99ff5f6751aafcf3ff8dab16e32c74321604bf3d25d5aa929b63db4de87209b2eb4a54a362e59a4fcf808ca188b67f5012a923",
+      "fileSize": 2901
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

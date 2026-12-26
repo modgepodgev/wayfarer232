@@ -1,0 +1,11 @@
+{
+  "title": "Interplanar Projector",
+  "icon": "exposure:interplanar_projector",
+  "categories": {
+    "wayfarer:technology": [
+      944,
+      457
+    ]
+  },
+  "dependencies": "wayfarer:technology/camera"
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Technology",
+  "icon": "wayfarer:wrench",
+  "position": [
+    80,
+    -24
+  ],
+  "unlockable": false
+}

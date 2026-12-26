@@ -1,0 +1,23 @@
+{
+  "title": "First Contact",
+  "icon": "nomansland:warding_effigy",
+  "categories": {
+    "wayfarer:adventure": [
+      0,
+      -112
+    ]
+  },
+  "type": "achievement",
+  "dependencies": [
+    {
+      "id": "wayfarer:adventure/find_alchemist_ruins",
+      "route": [
+        [
+          0,
+          -80
+        ]
+      ],
+      "type": "advancement"
+    }
+  ]
+}

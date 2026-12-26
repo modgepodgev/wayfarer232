@@ -1,0 +1,11 @@
+{
+  "title": "Thorn Ring",
+  "icon": "wayfarer:thorn_ring",
+  "categories": {
+    "wayfarer:adventure": [
+      696,
+      112
+    ]
+  },
+  "dependencies": "wayfarer:adventure/ring"
+}

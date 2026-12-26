@@ -1,0 +1,16 @@
+{
+  "item.supplementaries.lumisene_bucket": "Oil Bucket",
+  "item.supplementaries.wrench": "Crowbar",
+  "block.supplementaries.fine_wood": "Treated Logs",
+  "block.supplementaries.fine_wood_stairs": "Treated Log Stairs",
+  "block.supplementaries.fine_wood_slab": "Treated Log Slab",
+  "block.supplementaries.jar": "Large Jar",
+  "block.supplementaries.slidy_block": "Sturdy Mineral Block",
+  "block.supplementaries.statue": "Small Statue",
+  "block.supplementaries.lunch_basket": "Lunchbox",
+  "item.supplementaries.lunch_basket": "Lunchbox",
+  "gui.supplementaries.lunch_basket": "Lunchbox",
+  "subtitles.supplementaries.lunch_basket.close": "Lunchbox closed",
+  "subtitles.supplementaries.lunch_basket.open": "Lunchbox opened",
+  "tag.item.supplementaries.lunch_basket_blacklist": "Lunchbox Blacklist"
+}

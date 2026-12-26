@@ -1,0 +1,30 @@
+{
+  "title": "Got the Munchies",
+  "icon": "supplementaries:lunch_basket",
+  "categories": {
+    "wayfarer:progression": [
+      256,
+      -72
+    ]
+  },
+  "dependencies": "wayfarer:progression/tin",
+  "description": "Craft a Lunchbox to better bring food wherever you go",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "#wayfarer:lunchboxes"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

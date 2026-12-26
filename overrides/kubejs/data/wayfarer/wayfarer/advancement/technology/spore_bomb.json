@@ -1,0 +1,11 @@
+{
+  "title": "Spore Bomb",
+  "icon": "tolerable_creepers:spore_bomb",
+  "categories": {
+    "wayfarer:technology": [
+      712,
+      560
+    ]
+  },
+  "dependencies": "wayfarer:technology/gunpowder"
+}

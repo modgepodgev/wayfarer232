@@ -1,0 +1,6 @@
+{
+  "id": "create:valve_handle",
+  "colors": {
+    "default": "create:copper_valve_handle"
+  }
+}

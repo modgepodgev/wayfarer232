@@ -1,0 +1,25 @@
+{
+  "title": "Grave Matters",
+  "icon": "newworld:tombstone",
+  "type": "feat",
+  "categories": {
+    "wayfarer:progression": [
+      -62,
+      -95
+    ]
+  },
+  "dependencies": "wayfarer:progression/death",
+  "hidden": true,
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "held": {
+          "trigger": "wayfarer:tombstone_corpse"
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  },
+  "description": "Use a Tombstone to protect your corpse from outside influence"
+}

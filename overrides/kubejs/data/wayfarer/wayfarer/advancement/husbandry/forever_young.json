@@ -1,0 +1,42 @@
+{
+  "title": "Forever Young",
+  "icon": "poisonous_potato",
+  "categories": {
+    "wayfarer:husbandry": [
+      176,
+      72
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/breed"
+  ],
+  "steps": [
+    {
+      "type": "single",
+      "trigger": {
+        "type": "criteria",
+        "criteria": {
+          "locked": {
+            "trigger": "player_interacted_with_entity",
+            "conditions": {
+              "item": {
+                "items": "#foreverachild:age_locking"
+              },
+              "entity": [
+                {
+                  "condition": "entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "flags": {
+                      "is_baby": true
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

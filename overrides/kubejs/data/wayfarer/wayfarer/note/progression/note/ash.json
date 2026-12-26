@@ -1,0 +1,10 @@
+{
+  "text": "Burning wood leaves Ash behind.",
+  "categories": {
+    "wayfarer:progression": [
+      696,
+      -48
+    ]
+  },
+  "dependencies": "wayfarer:progression/coke_coal"
+}

@@ -1,0 +1,14 @@
+{
+  "type": "mixed_litter:simple_texture",
+  "group": "wayfarer:mime",
+  "conditions": {
+    "entity_predicate": {
+      "location": {
+        "biomes": "#minecraft:is_nether"
+      }
+    }
+  },
+  "arguments": {
+  "texture": "wayfarer:mob_variants/mime_nether"
+  }
+}

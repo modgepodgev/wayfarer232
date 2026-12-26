@@ -1,0 +1,7 @@
+{
+  "type": "mixed_litter:simple_texture",
+  "group": "wayfarer:zombie",
+  "arguments": {
+  "texture": "wayfarer:mob_variants/zombie/zombie_baker"
+  }
+}

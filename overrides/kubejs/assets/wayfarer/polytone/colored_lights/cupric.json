@@ -1,0 +1,24 @@
+{
+  "targets": [
+    "minecraft:verdant_froglight",
+    "caverns_and_chasms:cupric_torch",
+    "caverns_and_chasms:cupric_wall_torch",
+    "caverns_and_chasms:cupric_lantern",
+    "caverns_and_chasms:cupric_campfire",
+    "caverns_and_chasms:cupric_fire",
+    "caverns_and_chasms:cupric_brazier",
+    "blocksabound:copper_light_bulb",
+    "blocksabound:copper_cage_light_bulb",
+    "blocksabound:shaded_copper_light_bulb",
+    "blocksabound:aberrant_fluorescent_tube",
+    "wayfarer:cupric_brazier",
+    "wayfarer:cupric_stone_brazier",
+    "wayfarer:sconce_cupric_torch",
+    "wayfarer:sconce_cupric_wall_torch",
+    "wayfarer:sconce_cupric_torch_lever"
+  ],
+  "colored_light": {
+    "color": "#d3f96b",
+    "brightness": 0.8
+  }
+}

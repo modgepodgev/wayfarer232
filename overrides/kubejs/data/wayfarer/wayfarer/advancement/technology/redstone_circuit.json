@@ -1,0 +1,11 @@
+{
+  "title": "Redstone Circuitry",
+  "icon": "wayfarer:redstone_circuit",
+  "categories": {
+    "wayfarer:technology": [
+      56,
+      -64
+    ]
+  },
+  "dependencies": "wayfarer:technology/redstone"
+}

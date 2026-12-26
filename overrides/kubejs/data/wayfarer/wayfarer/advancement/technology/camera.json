@@ -1,0 +1,15 @@
+{
+  "title": "Camera",
+  "icon": "exposure:camera",
+  "categories": {
+    "wayfarer:technology": [
+      912,
+      457
+    ]
+  },
+  "dependencies": {
+    "id": "wayfarer:technology/redstone_circuit",
+    "connection": false,
+    "type": "advancement"
+  }
+}

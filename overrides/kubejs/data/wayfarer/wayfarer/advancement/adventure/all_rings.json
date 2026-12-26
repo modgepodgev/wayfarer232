@@ -1,0 +1,12 @@
+{
+  "title": "All Rings",
+  "icon": "wayfarer:ailward_ring",
+  "type": "challenge",
+  "categories": {
+    "wayfarer:adventure": [
+      760,
+      48
+    ]
+  },
+  "dependencies": "wayfarer:adventure/ring"
+}

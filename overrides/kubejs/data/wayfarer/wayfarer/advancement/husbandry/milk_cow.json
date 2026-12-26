@@ -1,0 +1,40 @@
+{
+  "title": "Got Milk?",
+  "icon": "milk_bucket",
+  "categories": {
+    "wayfarer:husbandry": [
+      216,
+      120
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/breed"
+  ],
+  "steps": [
+    {
+      "type": "single",
+      "trigger": {
+        "type": "criteria",
+        "criteria": {
+          "milked": {
+            "trigger": "player_interacted_with_entity",
+            "conditions": {
+              "item": {
+                "items": "#wayfarer:milking_containers"
+              },
+              "entity": [
+                {
+                  "condition": "entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "type": "#wayfarer:milkable"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

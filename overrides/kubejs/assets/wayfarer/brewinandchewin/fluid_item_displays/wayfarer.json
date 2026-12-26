@@ -1,0 +1,12 @@
+{
+  "minecraft:lava": "minecraft:lava_bucket",
+  "wayfarer:cloudy_solution": "minecraft:dragon_breath",
+  
+  "wayfarer:molten_copper": "minecraft:copper_ingot",
+  "wayfarer:molten_iron": "minecraft:iron_ingot",
+  "wayfarer:molten_gold": "minecraft:gold_ingot",
+  "wayfarer:molten_bronze": "wayfarer:bronze_ingot",
+  "wayfarer:molten_steel": "wayfarer:steel_ingot",
+  "wayfarer:molten_silver": "wayfarer:silver_ingot",
+  "wayfarer:molten_tin": "wayfarer:tin_ingot"
+}

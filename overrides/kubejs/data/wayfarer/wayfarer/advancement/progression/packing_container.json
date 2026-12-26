@@ -1,0 +1,36 @@
+{
+  "title": "I\u0027ve got a thing for efficient storage",
+  "icon": "caverns_and_chasms:packing_container",
+  "categories": {
+    "wayfarer:progression": [
+      613,
+      168
+    ]
+  },
+  "dependencies": [
+    "wayfarer:progression/bundle"
+  ],
+  "type": "feat",
+  "description": "Fill a Packing Container",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "full": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "caverns_and_chasms:packing_container",
+                "predicates": {
+                  "wayfarer:full_packing_container": {}
+                }
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

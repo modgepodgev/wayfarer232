@@ -1,0 +1,13 @@
+{
+  "targets": [
+    "minecraft:lava",
+    "minecraft:magma_block",
+    "minecraft:shroomlight",
+    "nomansland:vermilion_froglight",
+    "blocksabound:hot_fluorescent_tube"
+  ],
+  "colored_light": {
+    "color": "#ff993f",
+    "brightness": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Treat Them Right, In Life and Death",
+  "icon": "minecraft:leather",
+  "categories": {
+    "wayfarer:progression": [
+      520,
+      192
+    ]
+  },
+  "dependencies": "wayfarer:progression/wax",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "minecraft:leather"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  },
+  "description": "Obtain Leather by treating Raw Hide with Wax"
+}

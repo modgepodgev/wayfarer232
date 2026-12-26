@@ -1,0 +1,64 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"textures": {
+		"1": "caverns_and_chasms:block/refractor_cube",
+		"particle": "block/redstone_torch",
+		"torch": "block/redstone_torch"
+	},
+	"elements": [
+		{
+			"from": [5, 6, 1],
+			"to": [7, 6, 3],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-2, -1, -1]},
+			"faces": {
+				"up": {"uv": [7, 6, 9, 8], "texture": "#torch"}
+			}
+		},
+		{
+			"from": [5, 2, 1],
+			"to": [7, 6, 3],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-2, -1, -1]},
+			"faces": {
+				"east": {"uv": [7, 6, 9, 10], "texture": "#torch"},
+				"west": {"uv": [7, 6, 9, 10], "texture": "#torch"}
+			}
+		},
+		{
+			"from": [5, 2, 1],
+			"to": [7, 6, 3],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-2, -1, -1]},
+			"faces": {
+				"north": {"uv": [7, 6, 9, 10], "texture": "#torch"},
+				"south": {"uv": [7, 6, 9, 10], "texture": "#torch"}
+			}
+		},
+		{
+			"name": "OuterGlow",
+			"from": [7.5, 6.5, 3.5],
+			"to": [4.5, 3.5, 0.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7.5, 6.5, 3.5]},
+			"faces": {
+				"north": {"uv": [6, 6, 7, 7], "texture": "#torch"},
+				"east": {"uv": [6, 6, 7, 7], "texture": "#torch"},
+				"south": {"uv": [6, 6, 7, 7], "texture": "#torch"},
+				"west": {"uv": [6, 6, 7, 7], "texture": "#torch"},
+				"up": {"uv": [6, 6, 7, 7], "texture": "#torch"},
+				"down": {"uv": [6, 6, 7, 7], "texture": "#torch"}
+			}
+		},
+		{
+			"from": [5.995, 2, 5.995],
+			"to": [10.005, 4.01, 10.005],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7.995, 2, 7.995]},
+			"faces": {
+				"north": {"uv": [0, 4, 4, 6], "texture": "#1"},
+				"east": {"uv": [0, 4, 4, 6], "texture": "#1"},
+				"south": {"uv": [0, 4, 4, 6], "texture": "#1"},
+				"west": {"uv": [0, 4, 4, 6], "texture": "#1"},
+				"up": {"uv": [0, 0, 4, 4], "rotation": 180, "texture": "#1"}
+			}
+		}
+	]
+}

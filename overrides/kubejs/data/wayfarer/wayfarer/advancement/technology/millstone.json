@@ -1,0 +1,11 @@
+{
+  "title": "Millstone",
+  "icon": "wayfarer:millstone",
+  "categories": {
+    "wayfarer:technology": [
+      144,
+      120
+    ]
+  },
+  "dependencies": "wayfarer:technology/power"
+}

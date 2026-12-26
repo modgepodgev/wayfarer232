@@ -1,0 +1,11 @@
+{
+	"match": {
+		"items": [
+			"wayfarer:bone_ash",
+			"wayfarer:chthonic_calculus",
+			"portablehole:portable_hole"
+		]
+	},
+	"luminance": 6,
+	"water_sensitive": false
+}

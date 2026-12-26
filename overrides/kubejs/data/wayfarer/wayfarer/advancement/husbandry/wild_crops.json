@@ -1,0 +1,29 @@
+{
+  "title": "Wild Crops",
+  "icon": "brewinandchewin:wild_corn",
+  "categories": {
+    "wayfarer:husbandry": [
+      152,
+      0
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/gather"
+  ],
+  "steps": [
+    {
+      "type": "single",
+      "trigger": {
+        "type": "criteria",
+        "criteria": {
+          "harvested": {
+            "trigger": "wayfarer:harvested_block",
+            "conditions": {
+              "block": "#wayfarer:wild_crops"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

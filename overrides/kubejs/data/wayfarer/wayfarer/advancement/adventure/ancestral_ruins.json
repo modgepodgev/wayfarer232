@@ -1,0 +1,12 @@
+{
+  "title": "Old Stories",
+  "icon": "nomansland:ancestral_effigy",
+  "description": "Discover an Ancestral Ruin lost to time",
+  "type": "achievement",
+  "categories": {
+    "wayfarer:adventure": [
+      638,
+      -220
+    ]
+  }
+}

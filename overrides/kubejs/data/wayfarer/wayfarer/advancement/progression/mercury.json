@@ -1,0 +1,51 @@
+{
+  "title": "Sacred Metallurgy III",
+  "icon": "wayfarer:mercury_ingot",
+  "categories": {
+    "wayfarer:progression": [
+      589,
+      -112
+    ],
+    "wayfarer:magic": [
+      90,
+      18
+    ]
+  },
+  "description": "Obtain Mercury, the cosmic metal of flow and mind.",
+  "type": "feat",
+  "dependencies": [
+    {
+      "id": "wayfarer:progression/gold",
+      "connection": false,
+      "type": "advancement"
+    },
+    {
+      "id": "wayfarer:progression/silver",
+      "connection": false,
+      "type": "advancement"
+    },
+    {
+      "id": "wayfarer:progression/blast_furnace",
+      "connection": false,
+      "type": "advancement"
+    }
+  ],
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "wayfarer:mercury_ingot"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

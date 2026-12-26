@@ -1,0 +1,10 @@
+{
+  "text": "Copper is found in large veins below sea level.",
+  "categories": {
+    "wayfarer:progression": [
+      200,
+      72
+    ]
+  },
+  "dependencies": "wayfarer:progression/copper"
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Aviator Goggles",
+  "icon": "aeronautics:aviators_goggles",
+  "categories": {
+    "wayfarer:technology": [
+      944,
+      433
+    ]
+  },
+  "dependencies": [
+    "wayfarer:technology/goggles",
+    {
+      "id": "wayfarer:technology/titanium",
+      "connection": false,
+      "type": "advancement"
+    }
+  ]
+}

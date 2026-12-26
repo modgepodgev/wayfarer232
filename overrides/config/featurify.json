@@ -1,0 +1,137 @@
+{
+  "config_version": "1.0.4",
+  "config_datetime": "2026-07-15_17-50-07",
+  "global": {
+    "disable_all_placed_features": false
+  },
+  "placed_features": [
+    {
+      "name": "minecraft:ore_lapis",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:ore_lapis_buried",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:patch_sugar_cane",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:patch_sugar_cane_badlands",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:patch_sugar_cane_desert",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:patch_sugar_cane_swamp",
+      "is_disabled": true
+    },
+    {
+      "name": "caverns_and_chasms:false_hope",
+      "is_disabled": true
+    },
+    {
+      "name": "caverns_and_chasms:ore_gold_and_silver_lower",
+      "is_disabled": true
+    },
+    {
+      "name": "caverns_and_chasms:ore_gold_buried_with_silver",
+      "is_disabled": true
+    },
+    {
+      "name": "caverns_and_chasms:ore_silver_buried",
+      "is_disabled": true
+    },
+    {
+      "name": "caverns_and_chasms:ore_silver_buried_with_gold",
+      "is_disabled": true
+    },
+    {
+      "name": "caverns_and_chasms:ore_silver_extra",
+      "is_disabled": true
+    },
+    {
+      "name": "caverns_and_chasms:ore_spinel",
+      "is_disabled": true
+    },
+    {
+      "name": "caverns_and_chasms:ore_spinel_buried",
+      "is_disabled": true
+    },
+    {
+      "name": "caverns_and_chasms:patch_cave_growths",
+      "is_disabled": true
+    },
+    {
+      "name": "create:striated_ores_nether",
+      "is_disabled": true
+    },
+    {
+      "name": "create:striated_ores_overworld",
+      "is_disabled": true
+    },
+    {
+      "name": "create:zinc_ore",
+      "is_disabled": true
+    },
+    {
+      "name": "farmersdelight:patch_wild_beetroots",
+      "is_disabled": true
+    },
+    {
+      "name": "farmersdelight:patch_wild_cabbages",
+      "is_disabled": true
+    },
+    {
+      "name": "farmersdelight:patch_wild_carrots",
+      "is_disabled": true
+    },
+    {
+      "name": "farmersdelight:patch_wild_onions",
+      "is_disabled": true
+    },
+    {
+      "name": "farmersdelight:patch_wild_potatoes",
+      "is_disabled": true
+    },
+    {
+      "name": "farmersdelight:patch_wild_rice",
+      "is_disabled": true
+    },
+    {
+      "name": "farmersdelight:patch_wild_tomatoes",
+      "is_disabled": true
+    },
+    {
+      "name": "newworld:birch_cherry_grove",
+      "is_disabled": true
+    },
+    {
+      "name": "nirvana:patch_wild_hemp",
+      "is_disabled": true
+    },
+    {
+      "name": "supplementaries:wild_flax",
+      "is_disabled": true
+    },
+    {
+      "name": "upgrade_aquatic:patch_flowering_rush",
+      "is_disabled": true
+    },
+    {
+      "name": "upgrade_aquatic:patch_pickerelweed",
+      "is_disabled": true
+    },
+    {
+      "name": "upgrade_aquatic:patch_pickerelweed_extra",
+      "is_disabled": true
+    },
+    {
+      "name": "upgrade_aquatic:river_tree",
+      "is_disabled": true
+    }
+  ]
+}

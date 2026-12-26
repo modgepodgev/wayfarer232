@@ -1,0 +1,9 @@
+{
+  "title": "Combat",
+  "icon": "wayfarer:silver_sword",
+  "position": [
+    -56,
+    32
+  ],
+  "unlockable": false
+}

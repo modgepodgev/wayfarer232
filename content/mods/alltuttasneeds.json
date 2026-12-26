@@ -1,0 +1,23 @@
+{
+  "name": "All Tutta's Needs",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "XVZogNXg",
+      "slug": "alltuttasneeds",
+      "versionId": "dvb3tVEM",
+      "versionNumber": "2.1.0",
+      "filename": "alltuttasneeds-2.1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/XVZogNXg/versions/dvb3tVEM/alltuttasneeds-2.1.0.jar",
+      "sha1": "466a4dfb1923ea31aff7679ce9361cec59d5e3e9",
+      "sha512": "ccabb3c948f4fcfbf0727c38679560d15840d9f5c91d565c12cb7c4bfae0b5bfe5801d1ac8ddf66aa7a090f3a9580da6a87944939dd635e6ee1f9496684a04be",
+      "fileSize": 6799985
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

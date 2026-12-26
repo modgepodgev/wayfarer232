@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#c:is_jungle",
+  "features": [
+    "wayfarer:ore_lapis_temporary"
+  ],
+  "step": "underground_ores"
+}

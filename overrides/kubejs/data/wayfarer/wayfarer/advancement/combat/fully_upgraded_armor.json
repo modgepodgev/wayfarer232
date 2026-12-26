@@ -1,0 +1,23 @@
+{
+  "title": "Fully Upgraded Full Armor",
+  "type": "challenge",
+  "icon": "minecraft:diamond_chestplate",
+  "categories": {
+    "wayfarer:combat": [
+      -46,
+      92
+    ]
+  },
+  "dependencies": [
+    {
+      "id": "wayfarer:progression/upgrade_tool",
+      "connection": false,
+      "type": "advancement"
+    },
+    {
+      "id": "wayfarer:progression/full_armor",
+      "connection": false,
+      "type": "advancement"
+    }
+  ]
+}

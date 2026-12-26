@@ -1,0 +1,23 @@
+{
+  "title": "Breed Farm Animals",
+  "icon": "minecraft:cookie",
+  "categories": {
+    "wayfarer:husbandry": [
+      264,
+      72
+    ]
+  },
+  "description": "Breed all farm animals",
+  "type": "feat",
+  "dependencies": [
+    "wayfarer:husbandry/breed"
+  ],
+  "steps": {
+    "source": {
+      "set": "bred",
+      "tag": "wayfarer:farm_animals",
+      "type": "tracked"
+    },
+    "type": "counter"
+  }
+}

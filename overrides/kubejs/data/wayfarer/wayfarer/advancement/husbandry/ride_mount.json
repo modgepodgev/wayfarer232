@@ -1,0 +1,14 @@
+{
+  "title": "Saddle Up!",
+  "icon": "minecraft:saddle",
+  "categories": {
+    "wayfarer:adventure": [
+      205,
+      -68
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/tame"
+  ],
+  "type": "achievement"
+}

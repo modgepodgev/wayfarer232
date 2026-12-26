@@ -1,0 +1,43 @@
+{
+  "title": "Harnessed Logos I",
+  "icon": "minecraft:furnace",
+  "categories": {
+    "wayfarer:progression": [
+      229,
+      0
+    ]
+  },
+  "dependencies": [
+    {
+      "id": "wayfarer:progression/bone_pick",
+      "route": [
+        [
+          200,
+          0
+        ]
+      ],
+      "type": "advancement"
+    }
+  ],
+  "description": "Craft a Furnace, to begin your mastery of Fire, and the change therein.",
+  "steps": [
+    {
+      "type": "single",
+      "trigger": {
+        "type": "criteria",
+        "criteria": {
+          "done": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": "minecraft:furnace"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

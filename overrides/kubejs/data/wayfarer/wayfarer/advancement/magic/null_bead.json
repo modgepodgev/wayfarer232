@@ -1,0 +1,13 @@
+{
+  "title": "First, There was an Explosion",
+  "description": "Obtain a Null Bead",
+  "icon": "wayfarer:null_bead",
+  "categories": {
+    "wayfarer:magic": [
+      0,
+      -32
+    ]
+  },
+  "type": "feat",
+  "hidden": true
+}

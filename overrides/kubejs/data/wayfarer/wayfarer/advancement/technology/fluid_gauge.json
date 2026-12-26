@@ -1,0 +1,11 @@
+{
+  "title": "Fluid Gauge",
+  "icon": "wayfarer:fluid_gauge",
+  "categories": {
+    "wayfarer:technology": [
+      56,
+      -240
+    ]
+  },
+  "dependencies": "wayfarer:technology/hermetic_alloy"
+}

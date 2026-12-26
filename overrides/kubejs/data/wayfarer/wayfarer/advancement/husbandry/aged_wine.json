@@ -1,0 +1,50 @@
+{
+  "title": "Nicely Done",
+  "icon": {
+    "item": {
+      "id": "brewinandchewin:red_wine",
+      "count": 1,
+      "components": {
+        "brewinandchewin:wine_contents": {
+          "distillates": 2,
+          "aging_cycles": 2
+        }
+      }
+    },
+    "type": "item"
+  },
+  "categories": {
+    "wayfarer:husbandry": [
+      -136,
+      184
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/wine",
+    "wayfarer:husbandry/distillery"
+  ],
+  "type": "feat",
+  "description": "Obtain Finely Aged Wine",
+  "steps": [
+    {
+      "type": "single",
+      "trigger": {
+        "type": "criteria",
+        "criteria": {
+          "obtained": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "predicates": {
+                    "wayfarer:finely_aged_wine": {}
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

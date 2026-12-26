@@ -1,0 +1,25 @@
+{
+  "title": "Matchmaker",
+  "icon": "golden_carrot",
+  "categories": {
+    "wayfarer:husbandry": [
+      312,
+      72
+    ]
+  },
+  "description": "Breed all the animals",
+  "type": "challenge",
+  "dependencies": [
+    "wayfarer:husbandry/breed_farm_animals"
+  ],
+  "steps": [
+    {
+      "type": "counter",
+      "source": {
+        "type": "tracked",
+        "set": "bred",
+        "tag": "wayfarer:breedable"
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Goggles",
+  "icon": "create:goggles",
+  "categories": {
+    "wayfarer:technology": [
+      912,
+      433
+    ]
+  },
+  "dependencies": {
+    "id": "wayfarer:technology/leaden_alloy",
+    "connection": false,
+    "type": "advancement"
+  }
+}

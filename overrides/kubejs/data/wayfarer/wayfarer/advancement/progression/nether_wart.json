@@ -1,0 +1,31 @@
+{
+  "title": "Alchemical Essentials",
+  "icon": "minecraft:nether_wart",
+  "categories": {
+    "wayfarer:progression": [
+      862,
+      -72
+    ]
+  },
+  "dependencies": "wayfarer:progression/nether_fortress",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "minecraft:nether_wart"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  },
+  "description": "Obtain Nether Wart, a renewable and wondrous growth from the Nether",
+  "type": "achievement"
+}

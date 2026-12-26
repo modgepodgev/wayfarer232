@@ -1,0 +1,120 @@
+{
+  "renames": [
+    {
+      "from": "wayfarer:husbandry/node_1",
+      "to": "wayfarer:husbandry/gather"
+    },
+    {
+      "from": "wayfarer:husbandry/node_1",
+      "to": "wayfarer:husbandry/plant_seed"
+    },
+    {
+      "from": "wayfarer:husbandry/node_1",
+      "to": "wayfarer:husbandry/plant_rice"
+    },
+    {
+      "from": "wayfarer:husbandry/node_1",
+      "to": "wayfarer:husbandry/fertilizer"
+    },
+    {
+      "from": "wayfarer:husbandry/node_2",
+      "to": "wayfarer:husbandry/ride_mount"
+    },
+    {
+      "from": "wayfarer:husbandry/node_3",
+      "to": "wayfarer:husbandry/summon_allay"
+    },
+    {
+      "from": "wayfarer:husbandry/node_4",
+      "to": "wayfarer:husbandry/summon_vex"
+    },
+    {
+      "from": "wayfarer:husbandry/node_1",
+      "to": "wayfarer:husbandry/forever_young"
+    },
+    {
+      "from": "wayfarer:husbandry/node_3",
+      "to": "wayfarer:husbandry/geep"
+    },
+    {
+      "from": "wayfarer:husbandry/node_4",
+      "to": "wayfarer:husbandry/milk_cow"
+    },
+    {
+      "from": "wayfarer:husbandry/node_5",
+      "to": "wayfarer:husbandry/revive_pet"
+    },
+    {
+      "from": "wayfarer:husbandry/node_1",
+      "to": "wayfarer:husbandry/herd"
+    },
+    {
+      "from": "wayfarer:husbandry/node_3",
+      "to": "wayfarer:husbandry/pick_fruit"
+    },
+    {
+      "from": "wayfarer:husbandry/node_4",
+      "to": "wayfarer:husbandry/grow_fruit_tree"
+    },
+    {
+      "from": "wayfarer:husbandry/node_5",
+      "to": "wayfarer:husbandry/distillery"
+    },
+    {
+      "from": "wayfarer:husbandry/node_6",
+      "to": "wayfarer:husbandry/pale_horn"
+    },
+    {
+      "from": "wayfarer:husbandry/node_7",
+      "to": "wayfarer:husbandry/geep"
+    },
+    {
+      "from": "wayfarer:husbandry/node_8",
+      "to": "wayfarer:husbandry/fill_cauldrons"
+    },
+    {
+      "from": "wayfarer:husbandry/node_1",
+      "to": "wayfarer:husbandry/full_kitchen"
+    },
+    {
+      "from": "wayfarer:husbandry/node_2",
+      "to": "wayfarer:husbandry/tree"
+    },
+    {
+      "from": "wayfarer:magic/node_1",
+      "to": "wayfarer:magic/burial_rite"
+    },
+    {
+      "from": "wayfarer:adventure/node_1",
+      "to": "wayfarer:adventure/thrasher_tooth"
+    },
+    {
+      "from": "wayfarer:combat/node_1",
+      "to": "wayfarer:combat/briar"
+    },
+    {
+      "from": "wayfarer:combat/node_1",
+      "to": "wayfarer:combat/crossbows"
+    },
+    {
+      "from": "wayfarer:progression/node_1",
+      "to": "wayfarer:progression/fill_rucksack"
+    },
+    {
+      "from": "wayfarer:magic/node_1",
+      "to": "wayfarer:magic/arcane_prism"
+    },
+    {
+      "from": "wayfarer:magic/node_2",
+      "to": "wayfarer:magic/arcane_workbench"
+    },
+    {
+      "from": "wayfarer:magic/node_3",
+      "to": "wayfarer:magic/enchanted_tools"
+    },
+    {
+      "from": "wayfarer:magic/node_1",
+      "to": "wayfarer:magic/null_bead"
+    }
+  ]
+}

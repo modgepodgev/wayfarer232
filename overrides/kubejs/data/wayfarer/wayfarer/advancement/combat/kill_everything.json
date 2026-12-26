@@ -1,0 +1,12 @@
+{
+  "title": "Monsters Hunted",
+  "type": "challenge",
+  "icon": "wayfarer:silver_sword",
+  "categories": {
+    "wayfarer:combat": [
+      65,
+      -1
+    ]
+  },
+  "description": "Kill all Enemies."
+}

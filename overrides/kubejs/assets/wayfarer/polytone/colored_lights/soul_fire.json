@@ -1,0 +1,22 @@
+{
+  "targets": [
+    "minecraft:soul_torch",
+    "minecraft:soul_wall_torch",
+    "minecraft:soul_lantern",
+    "minecraft:soul_campfire",
+    "minecraft:soul_fire",
+    "abundant_atmosphere:cerulean_froglight",
+    "blocksabound:soul_light_bulb",
+    "blocksabound:soul_cage_light_bulb",
+    "blocksabound:shaded_soul_light_bulb",
+    "blocksabound:cool_fluorescent_tube",
+    "nomansland:sconce_soul_torch",
+    "nomansland:sconce_soul_wall_torch",
+    "upgrade_aquatic:tooth_lantern",
+    "wayfarer:sconce_soul_torch_lever"
+  ],
+  "colored_light": {
+    "color": "#cfe1c8",
+    "brightness": 0.8
+  }
+}

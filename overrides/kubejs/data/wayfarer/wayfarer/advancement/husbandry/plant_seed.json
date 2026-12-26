@@ -1,0 +1,57 @@
+{
+  "title": "Infinite Food Glitch?!",
+  "icon": "minecraft:wheat_seeds",
+  "categories": {
+    "wayfarer:husbandry": [
+      216,
+      0
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/wild_crops"
+  ],
+  "type": "achievement",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "seed": {
+          "trigger": "minecraft:placed_block",
+          "conditions": {
+            "location": [
+              {
+                "predicate": {
+                  "items": "#c:seeds"
+                },
+                "condition": "minecraft:match_tool"
+              }
+            ]
+          }
+        },
+        "crop": {
+          "trigger": "minecraft:placed_block",
+          "conditions": {
+            "location": [
+              {
+                "predicate": {
+                  "block": {
+                    "blocks": "#minecraft:crops"
+                  }
+                },
+                "condition": "minecraft:location_check"
+              }
+            ]
+          }
+        }
+      },
+      "requirements": [
+        [
+          "crop",
+          "seed"
+        ]
+      ],
+      "type": "criteria"
+    },
+    "type": "single"
+  },
+  "description": "Plant a crop in moist farmland"
+}

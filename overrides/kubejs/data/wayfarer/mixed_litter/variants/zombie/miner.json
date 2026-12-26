@@ -1,0 +1,14 @@
+{
+  "type": "mixed_litter:simple_texture",
+  "group": "wayfarer:zombie",
+  "conditions": {
+    "entity_predicate": {
+      "location": {
+        "biomes": "#c:is_cave"
+      }
+    }
+  },
+  "arguments": {
+  "texture": "wayfarer:mob_variants/zombie/zombie_miner"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "targets": [
+    "minecraft:beacon",
+    "minecraft:sea_lantern",
+    "wayfarer:sublime_focus"
+  ],
+  "colored_light": {
+    "color": "#ffffff",
+    "brightness": 1
+  }
+}

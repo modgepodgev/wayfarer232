@@ -1,0 +1,36 @@
+{
+  "title": "Sticks and Rope",
+  "description": "Craft your first primitive Tool",
+  "icon": "wayfarer:flint_axe",
+  "categories": {
+    "wayfarer:progression": [
+      0,
+      0
+    ]
+  },
+  "dependencies": [
+    "wayfarer:progression/beginning"
+  ],
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": [
+                  "wayfarer:flint_axe",
+                  "wayfarer:flint_shovel",
+                  "farmersdelight:flint_knife"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Designs",
+  "type": "feat",
+  "icon": "vanity:design",
+  "categories": {
+    "wayfarer:adventure": [
+      414,
+      172
+    ]
+  },
+  "description": "Find a Lost Design."
+}

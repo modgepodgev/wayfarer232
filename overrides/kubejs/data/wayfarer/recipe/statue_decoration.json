@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "mannequins:statue"
+    },
+    {
+      "item": "paper"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "vanity:design",
+    "components": {
+      "vanity:design": "vanity_statue_decoration:statue_decoration",
+      "minecraft:item_name": "{\"translate\": \"design.vanity_statue_decoration.statue_decoration\"}"
+    }
+  }
+}

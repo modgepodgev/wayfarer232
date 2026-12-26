@@ -1,0 +1,23 @@
+{
+  "title": "Lab Rat",
+  "icon": "minecraft:potion",
+  "categories": {
+    "wayfarer:progression": [
+      672,
+      -184
+    ]
+  },
+  "dependencies": [
+    "wayfarer:progression/brewing_stand"
+  ],
+  "type": "challenge",
+  "description": "Drink every brewable type of potion",
+  "steps": [
+    {
+      "type": "counter",
+      "source": {
+        "type": "potions"
+      }
+    }
+  ]
+}

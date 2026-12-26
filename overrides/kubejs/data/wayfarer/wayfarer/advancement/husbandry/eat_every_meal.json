@@ -1,0 +1,23 @@
+{
+  "title": "Master Chef",
+  "type": "challenge",
+  "icon": "farmersdelight:roast_chicken_block",
+  "categories": {
+    "wayfarer:husbandry": [
+      48,
+      168
+    ]
+  },
+  "description": "Eat a course of every meal",
+  "dependencies": [
+    "wayfarer:progression/cooking_pot"
+  ],
+  "steps": {
+    "source": {
+      "set": "consumed",
+      "tag": "farmersdelight:meals",
+      "type": "tracked"
+    },
+    "type": "counter"
+  }
+}

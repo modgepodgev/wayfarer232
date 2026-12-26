@@ -1,0 +1,12 @@
+{
+  "title": "Stormtuning Fork",
+  "icon": "wayfarer:stormtuning_fork",
+  "type": "feat",
+  "categories": {
+    "wayfarer:adventure": [
+      486,
+      28
+    ]
+  },
+  "hidden": true
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Magic",
+  "icon": "newworld:illager_tome",
+  "position": [
+    -80,
+    -24
+  ],
+  "unlockable": false
+}

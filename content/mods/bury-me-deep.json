@@ -1,0 +1,23 @@
+{
+  "name": "Bury Me Deep",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Sa8lEyhX",
+      "slug": "bury-me-deep",
+      "versionId": "gyssFSUH",
+      "versionNumber": "2.1.1",
+      "filename": "bury_me_deep-1.21.1-2.1.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Sa8lEyhX/versions/gyssFSUH/bury_me_deep-1.21.1-2.1.1.jar",
+      "sha1": "d1014ae9895966f4af3f59f399f930a41f2938c1",
+      "sha512": "35bbca71d35aeaf31931ed4361d6b1fabbb827b99e0f274fb07113547e457b0fcbd48e37084f0bd1e7ce353e51c424aa8c398c15e0dc2917f6a70f28a5e8c120",
+      "fileSize": 192570
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

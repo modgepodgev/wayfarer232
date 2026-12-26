@@ -1,0 +1,21 @@
+{
+  "targets": [
+    "wayfarer:flux_torch",
+    "wayfarer:flux_wall_torch",
+    "wayfarer:sconce_flux_torch",
+    "wayfarer:sconce_flux_wall_torch",
+    "wayfarer:sconce_flux_torch_lever",
+    "wayfarer:flux_lantern",
+    "wayfarer:flux_campfire",
+    "wayfarer:flux_brazier",
+    "wayfarer:flux_stone_brazier",
+    "wayfarer:flux_fire",
+    "wayfarer:flux_light_bulb",
+    "wayfarer:flux_cage_light_bulb",
+    "wayfarer:shaded_flux_light_bulb"
+  ],
+  "colored_light": {
+    "color": "#9c93da",
+    "brightness": 0.5
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Cinnabar",
+  "icon": "wayfarer:cinnabar",
+  "categories": {
+    "wayfarer:technology": [
+      56,
+      -120
+    ]
+  },
+  "dependencies": "wayfarer:technology/redstone"
+}

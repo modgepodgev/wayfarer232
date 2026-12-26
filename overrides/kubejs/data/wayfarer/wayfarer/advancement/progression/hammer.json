@@ -1,0 +1,30 @@
+{
+  "title": "Prithee, be careful",
+  "icon": "wayfarer:hammer",
+  "categories": {
+    "wayfarer:progression": [
+      368,
+      96
+    ]
+  },
+  "dependencies": "wayfarer:progression/sturdy_mineral",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "#c:tools/hammers"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  },
+  "description": "Obtain a Hammer: a tool, a weapon and an essential element of smithing"
+}

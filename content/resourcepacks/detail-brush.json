@@ -1,0 +1,23 @@
+{
+  "name": "Detail Brush",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "N5b9zcOL",
+      "slug": "detail-brush",
+      "versionId": "B1l9yF67",
+      "versionNumber": "1.8-1.20.2+",
+      "filename": "Detail-Brush-1.8-1.20.2+.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/N5b9zcOL/versions/B1l9yF67/Detail-Brush-1.8-1.20.2%2B.zip",
+      "sha1": "cd832b4f0c573112a60d1811d6f279931be5be49",
+      "sha512": "177f006b62972c2edefe602a6afc3f012b74a60b2ba09b2ea10c425bae04ae605a48276f7476869bee2bf81af1e3a6fb2fb4b837021a47ab37b11a068a7e25c4",
+      "fileSize": 99174
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

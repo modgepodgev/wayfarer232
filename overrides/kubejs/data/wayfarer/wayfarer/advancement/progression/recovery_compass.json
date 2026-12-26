@@ -1,0 +1,41 @@
+{
+  "title": "Echolocation",
+  "icon": "minecraft:recovery_compass",
+  "categories": {
+    "wayfarer:progression": [
+      -128,
+      -48
+    ]
+  },
+  "dependencies": "wayfarer:progression/death",
+  "description": "Locate your corpse with a Recovery Compass",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "targeting": {
+          "trigger": "minecraft:tick",
+          "conditions": {
+            "player": [
+              {
+                "predicate": {
+                  "slots": {
+                    "container.*": {
+                      "items": "minecraft:recovery_compass"
+                    }
+                  }
+                },
+                "entity": "this",
+                "condition": "minecraft:entity_properties"
+              },
+              {
+                "condition": "wayfarer:has_death_location"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

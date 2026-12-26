@@ -1,0 +1,12 @@
+{
+  "title": "Postmortal",
+  "description": "Use a Totem of Undying to cheat death.",
+  "type": "challenge",
+  "icon": "minecraft:totem_of_undying",
+  "categories": {
+    "wayfarer:adventure": [
+      0,
+      0
+    ]
+  }
+}

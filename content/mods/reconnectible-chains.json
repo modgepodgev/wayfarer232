@@ -1,0 +1,26 @@
+{
+  "name": "Reconnectible Chains",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "5pzBXDS3",
+      "slug": "reconnectible-chains",
+      "versionId": "UAITuNsU",
+      "versionNumber": "2.7.0+1.21.1-neoforge",
+      "filename": "connectiblechains-2.7.0+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/5pzBXDS3/versions/UAITuNsU/connectiblechains-2.7.0%2B1.21.1-neoforge.jar",
+      "sha1": "9949a98b6a0e435381424d79880e4420c9cd442b",
+      "sha512": "c4b85a38689a737afa655372b5328648b0c64a25ae45f2ca3c4424157b600f9ebc8070696cfc17812920b8f5222d3ee72c4015bb30415cbb63f89ed00cc26bac",
+      "fileSize": 315817
+    }
+  },
+  "dependents": [],
+  "optionalDependents": [
+    "C1MoWQlb"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

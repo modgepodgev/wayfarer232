@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+	"particle": "abundant_atmosphere:item/gourdnut_pudding_particle",
+    "layer0": "abundant_atmosphere:item/gourdnut_pudding"
+  }
+}

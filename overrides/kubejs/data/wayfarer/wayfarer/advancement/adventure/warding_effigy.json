@@ -1,0 +1,10 @@
+{
+  "title": "Warding Effigy",
+  "icon": "nomansland:warding_effigy",
+  "categories": {
+    "wayfarer:adventure": [
+      638,
+      -260
+    ]
+  }
+}

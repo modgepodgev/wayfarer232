@@ -1,0 +1,23 @@
+{
+  "title": "...And let the Feast begin",
+  "icon": "minecraft:golden_apple",
+  "categories": {
+    "wayfarer:husbandry": [
+      48,
+      216
+    ]
+  },
+  "description": "Eat everything that\u0027s edible, even if it\u0027s not good for you.",
+  "type": "challenge",
+  "dependencies": [
+    "wayfarer:husbandry/eat_every_meal"
+  ],
+  "steps": {
+    "source": {
+      "set": "consumed",
+      "tag": "wayfarer:edible",
+      "type": "tracked"
+    },
+    "type": "counter"
+  }
+}

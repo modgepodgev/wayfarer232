@@ -1,0 +1,33 @@
+{
+  "title": "Mundane Earths",
+  "icon": "wayfarer:raw_tin",
+  "categories": {
+    "wayfarer:progression": [
+      200,
+      -48
+    ]
+  },
+  "dependencies": "wayfarer:progression/bone_pick",
+  "description": "Find some Tin",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": [
+                  "wayfarer:raw_tin",
+                  "wayfarer:tin_ingot"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

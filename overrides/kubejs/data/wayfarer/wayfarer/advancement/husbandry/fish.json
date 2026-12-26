@@ -1,0 +1,34 @@
+{
+  "title": "I Only Say Morning",
+  "icon": "minecraft:fishing_rod",
+  "categories": {
+    "wayfarer:husbandry": [
+      -48,
+      -96
+    ]
+  },
+  "description": "Catch a Fish",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "caught": {
+          "trigger": "minecraft:fishing_rod_hooked",
+          "conditions": {
+            "item": {
+              "items": "#minecraft:fishes"
+            }
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  },
+  "dependencies": [
+    {
+      "id": "wayfarer:husbandry/gather",
+      "connection": false,
+      "type": "advancement"
+    }
+  ]
+}

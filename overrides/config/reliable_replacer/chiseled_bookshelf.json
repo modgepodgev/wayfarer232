@@ -1,0 +1,13 @@
+[
+  {
+    "inputs": [
+      "minecraft:chiseled_bookshelf"
+    ],
+    "output": "wayfarer:bookshelf",
+    "keep_states": true,
+    "keep_nbt": true,
+    "output_state_properties": {
+      "shape": "large"
+    }
+  }
+]

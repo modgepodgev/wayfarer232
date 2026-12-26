@@ -1,0 +1,12 @@
+{
+  "title": "Friendship",
+  "icon": "nomansland:ancient_bronze_mask",
+  "description": "Meet the Friend Moon",
+  "categories": {
+    "wayfarer:adventure": [
+      694,
+      -220
+    ]
+  },
+  "dependencies": "wayfarer:adventure/ancestral_ruins"
+}

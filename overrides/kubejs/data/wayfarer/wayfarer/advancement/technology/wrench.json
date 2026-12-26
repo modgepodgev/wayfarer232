@@ -1,0 +1,11 @@
+{
+  "title": "Wrench",
+  "icon": "wayfarer:wrench",
+  "categories": {
+    "wayfarer:technology": [
+      104,
+      -296
+    ]
+  },
+  "dependencies": "wayfarer:technology/lead"
+}

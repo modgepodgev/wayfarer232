@@ -1,0 +1,11 @@
+{
+  "title": "Wooden Propeller",
+  "icon": "aeronautics:wooden_propeller",
+  "categories": {
+    "wayfarer:technology": [
+      56,
+      144
+    ]
+  },
+  "dependencies": "wayfarer:technology/assembler"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Video Circuit",
+  "icon": "wayfarer:video_circuit",
+  "categories": {
+    "wayfarer:technology": [
+      96,
+      -88
+    ]
+  },
+  "dependencies": "wayfarer:technology/redstone_circuit"
+}

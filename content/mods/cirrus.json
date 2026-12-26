@@ -1,0 +1,23 @@
+{
+  "name": "Cirrus",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "SJDzFJH7",
+      "slug": "cirrus",
+      "versionId": "l9RtrPVC",
+      "versionNumber": "1.4.3",
+      "filename": "cirrus-neoforge-1.21.1-1.4.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/SJDzFJH7/versions/l9RtrPVC/cirrus-neoforge-1.21.1-1.4.3.jar",
+      "sha1": "8e9f4b31b8380f47808dcce7817bc3e2aa0031e4",
+      "sha512": "cf5c683f0a1ad08ce5986d13a8d37520947f8224ce536626deebccdf734e22553bf40ba97e08989ffcbe179c55a5c336df97633bffa9d38e1d7275daffc42c2a",
+      "fileSize": 6506080
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Mace",
+  "icon": "minecraft:mace",
+  "type": "feat",
+  "categories": {
+    "wayfarer:adventure": [
+      486,
+      -12
+    ]
+  },
+  "hidden": true
+}

@@ -1,0 +1,11 @@
+{
+  "type": "map_atlases:crafting_atlas",
+  "ingredients": [
+    {
+      "item": "wayfarer:scribing_tools"
+    },
+    {
+      "item": "minecraft:book"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Sealed Tank",
+  "icon": "wayfarer:sealed_tank",
+  "categories": {
+    "wayfarer:technology": [
+      56,
+      -192
+    ]
+  },
+  "dependencies": "wayfarer:technology/hermetic_alloy"
+}

@@ -1,0 +1,12 @@
+{
+  "text": "Hammers can be used to break iron blooms for nuggets.",
+  "categories": {
+    "wayfarer:progression": [
+      469,
+      0
+    ]
+  },
+  "dependencies": [
+    "wayfarer:progression/iron"
+  ]
+}

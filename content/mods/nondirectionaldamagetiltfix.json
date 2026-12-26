@@ -1,0 +1,23 @@
+{
+  "name": "Nondirectional Damage Tilt Fix",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "v2jWULk9",
+      "slug": "nondirectionaldamagetiltfix",
+      "versionId": "3DwNln0e",
+      "versionNumber": "0.4.0",
+      "filename": "nondirectionaldamagetiltfix-0.4.0-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/v2jWULk9/versions/3DwNln0e/nondirectionaldamagetiltfix-0.4.0-neoforge.jar",
+      "sha1": "f56a08fe5f0fef763c4e48e2c2a3c439aaf5145e",
+      "sha512": "8073f57290775fdaf9394e6a34965c36012760156ac8cdcfeb61718c5f874172cb19d337df78ac481d17efd2040e84b56666cb2a0db9309b8f662353b6a8ab2a",
+      "fileSize": 19431
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

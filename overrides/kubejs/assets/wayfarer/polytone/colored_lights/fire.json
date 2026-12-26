@@ -1,0 +1,20 @@
+{
+  "targets": [
+    "minecraft:torch",
+    "minecraft:wall_torch",
+    "minecraft:lantern",
+    "minecraft:campfire",
+    "minecraft:fire",
+    "minecraft:ochre_froglight",
+    "blocksabound:light_bulb",
+    "blocksabound:cage_light_bulb",
+    "blocksabound:shaded_light_bulb",
+    "blocksabound:warm_fluorescent_tube",
+    "nomansland:sconce_torch",
+    "nomansland:sconce_wall_torch"
+  ],
+  "colored_light": {
+    "color": "#ebd592",
+    "brightness": 1
+  }
+}

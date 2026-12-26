@@ -1,0 +1,32 @@
+{
+  "categories": {
+    "wayfarer:progression": [
+      256,
+      72
+    ]
+  },
+  "dependencies": "wayfarer:progression/copper",
+  "title": "Well Prepared",
+  "icon": "caverns_and_chasms:toolbox",
+  "description": "Craft a Toolbox to better store your equipment wherever you go.",
+  "steps": [
+    {
+      "type": "single",
+      "trigger": {
+        "type": "criteria",
+        "criteria": {
+          "done": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": "#wayfarer:toolboxes"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

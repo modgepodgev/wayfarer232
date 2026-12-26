@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "wayfarer_extras:orphic_stone_brazier"
+  ],
+  "colored_light": {
+    "color": "#46aa91",
+    "brightness": 0.8
+  }
+}

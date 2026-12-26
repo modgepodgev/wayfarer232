@@ -1,0 +1,58 @@
+{
+  "title": "Bee Our Guest",
+  "description": "Harvest from a Bee Nest",
+  "icon": "minecraft:bee_nest",
+  "categories": {
+    "wayfarer:husbandry": [
+      88,
+      -136
+    ]
+  },
+  "dependencies": {
+    "values": [
+      {
+        "id": "wayfarer:progression/tin",
+        "connection": false,
+        "type": "advancement"
+      },
+      {
+        "id": "wayfarer:progression/iron",
+        "connection": false,
+        "type": "advancement"
+      }
+    ],
+    "type": "any_of"
+  },
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "harvested": {
+          "trigger": "minecraft:item_used_on_block",
+          "conditions": {
+            "location": [
+              {
+                "predicate": {
+                  "block": {
+                    "blocks": "minecraft:bee_nest"
+                  }
+                },
+                "condition": "minecraft:location_check"
+              },
+              {
+                "predicate": {
+                  "items": [
+                    "minecraft:shears",
+                    "minecraft:glass_bottle"
+                  ]
+                },
+                "condition": "minecraft:match_tool"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

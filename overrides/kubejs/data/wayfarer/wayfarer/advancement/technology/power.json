@@ -1,0 +1,11 @@
+{
+  "title": "Power",
+  "icon": "create:water_wheel",
+  "categories": {
+    "wayfarer:technology": [
+      96,
+      72
+    ]
+  },
+  "dependencies": "wayfarer:technology/leaden_alloy"
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Rings",
+  "icon": "wayfarer:rusted_iron_ring",
+  "type": "feat",
+  "categories": {
+    "wayfarer:adventure": [
+      760,
+      112
+    ]
+  },
+  "hidden": true
+}

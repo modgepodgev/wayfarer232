@@ -1,0 +1,18 @@
+{
+  "title": "Propeller",
+  "icon": "aeronautics:andesite_propeller",
+  "categories": {
+    "wayfarer:technology": [
+      216,
+      176
+    ]
+  },
+  "dependencies": [
+    "wayfarer:technology/titanium",
+    {
+      "id": "wayfarer:technology/wooden_propeller",
+      "connection": false,
+      "type": "advancement"
+    }
+  ]
+}

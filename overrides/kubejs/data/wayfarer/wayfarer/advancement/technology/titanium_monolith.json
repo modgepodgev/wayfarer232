@@ -1,0 +1,13 @@
+{
+  "title": "Titanium Monolith",
+  "icon": "caverns_and_chasms:cassiterite",
+  "type": "challenge",
+  "categories": {
+    "wayfarer:technology": [
+      96,
+      176
+    ]
+  },
+  "dependencies": "wayfarer:technology/titanium",
+  "hidden": true
+}

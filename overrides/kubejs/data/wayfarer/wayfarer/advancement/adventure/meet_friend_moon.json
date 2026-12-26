@@ -1,0 +1,14 @@
+{
+  "title": "Friendship",
+  "type": "challenge",
+  "icon": "nomansland:ancient_bronze_mask",
+  "categories": {
+    "wayfarer:adventure": [
+      0,
+      -152
+    ]
+  },
+  "dependencies": [
+    "wayfarer:adventure/dream_moon"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Redstone",
+  "icon": "minecraft:redstone",
+  "categories": {
+    "wayfarer:technology": [
+      0,
+      -120
+    ]
+  },
+  "dependencies": [
+    {
+      "id": "wayfarer:progression/copper",
+      "connection": false,
+      "type": "advancement"
+    },
+    {
+      "id": "wayfarer:progression/iron",
+      "connection": false,
+      "type": "advancement"
+    }
+  ]
+}

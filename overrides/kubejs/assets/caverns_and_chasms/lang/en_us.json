@@ -1,0 +1,16 @@
+{
+  "item.caverns_and_chasms.kunai": "Throwing Knife",
+  "item.caverns_and_chasms.large_arrow": "Bolt Arrow",
+  
+  "item.caverns_and_chasms.zirconia": "Anomalous Quicksilver",
+
+  "block.caverns_and_chasms.tin_ore": "Titanium Ore",
+  "block.caverns_and_chasms.deepslate_tin_ore": "Deepslate Titanium Ore",
+  "block.caverns_and_chasms.cassiterite_tin_ore": "Rich Titanium Ore",
+  "block.caverns_and_chasms.cylindrite_tin_ore": "Cylindrite Titanium Ore",
+  "item.caverns_and_chasms.raw_tin": "Raw Titanium",
+  "block.caverns_and_chasms.raw_tin_block": "Raw Titanium Block",
+
+  "block.caverns_and_chasms.iron_chain": "Chain",
+  "block.caverns_and_chasms.golden_chain": "Gold Chain"
+}

@@ -1,0 +1,13 @@
+{
+  "text": "A Tiny Horseshoe Ring can...",
+  "categories": {
+    "wayfarer:adventure": [
+      205,
+      -92
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/ride_mount"
+  ],
+  "unlocked": false
+}

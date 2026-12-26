@@ -1,0 +1,27 @@
+{
+  "title": "Pale Horn",
+  "icon": "horseman:copper_horn",
+  "categories": {
+    "wayfarer:adventure": [
+      165,
+      -68
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/ride_mount"
+  ],
+  "description": "Summon your Horse with a Pale Horn",
+  "steps": [
+    {
+      "type": "single",
+      "trigger": {
+        "type": "criteria",
+        "criteria": {
+          "summoned": {
+            "trigger": "horseman:horse_summoned"
+          }
+        }
+      }
+    }
+  ]
+}

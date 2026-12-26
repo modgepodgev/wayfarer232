@@ -1,0 +1,11 @@
+{
+  "title": "Radio Circuit",
+  "icon": "wayfarer:radio_circuit",
+  "categories": {
+    "wayfarer:technology": [
+      96,
+      -64
+    ]
+  },
+  "dependencies": "wayfarer:technology/redstone_circuit"
+}

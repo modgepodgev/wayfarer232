@@ -1,0 +1,46 @@
+{
+  "title": "The Rumble of Scientific Triumph",
+  "icon": "wayfarer:steel_ingot",
+  "type": "milestone",
+  "categories": {
+    "wayfarer:progression": [
+      736,
+      36
+    ]
+  },
+  "dependencies": {
+    "values": [
+      "wayfarer:progression/blast_furnace",
+      {
+        "id": "wayfarer:progression/coke_coal",
+        "route": [
+          [
+            665,
+            0
+          ]
+        ],
+        "type": "advancement"
+      }
+    ],
+    "type": "any_of"
+  },
+  "description": "Obtain Steel, the perfected form of Iron.",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "wayfarer:steel_ingot"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

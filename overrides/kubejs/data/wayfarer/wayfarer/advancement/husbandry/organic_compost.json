@@ -1,0 +1,39 @@
+{
+  "title": "Organic Compost",
+  "icon": "farmersdelight:organic_compost",
+  "categories": {
+    "wayfarer:husbandry": [
+      216,
+      -80
+    ]
+  },
+  "description": "Place down some Compost to slowly turn it into Rich Soil",
+  "dependencies": [
+    "wayfarer:husbandry/fertilizer"
+  ],
+  "steps": [
+    {
+      "type": "single",
+      "trigger": {
+        "type": "criteria",
+        "criteria": {
+          "placed": {
+            "trigger": "minecraft:placed_block",
+            "conditions": {
+              "location": [
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "block": {
+                      "blocks": "farmersdelight:organic_compost"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

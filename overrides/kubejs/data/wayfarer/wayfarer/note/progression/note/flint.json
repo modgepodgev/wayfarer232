@@ -1,0 +1,10 @@
+{
+  "text": "Flint can be gathered by breaking Pebbles or Gravel.",
+  "categories": {
+    "wayfarer:progression": [
+      0,
+      -24
+    ]
+  },
+  "dependencies": "wayfarer:progression/flint_tool"
+}

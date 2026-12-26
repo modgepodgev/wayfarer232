@@ -1,0 +1,15 @@
+{
+  "title": "Gunpowder",
+  "icon": "minecraft:gunpowder",
+  "categories": {
+    "wayfarer:technology": [
+      640,
+      464
+    ]
+  },
+  "dependencies": {
+    "id": "wayfarer:progression/sulfur",
+    "connection": false,
+    "type": "advancement"
+  }
+}

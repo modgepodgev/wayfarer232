@@ -1,0 +1,11 @@
+{
+  "title": "Ink Bomb",
+  "icon": "nomansland:ink_bomb",
+  "categories": {
+    "wayfarer:technology": [
+      712,
+      368
+    ]
+  },
+  "dependencies": "wayfarer:technology/gunpowder"
+}

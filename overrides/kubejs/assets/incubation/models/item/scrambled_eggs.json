@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+	"particle": "wayfarer:item/scrambled_eggs_particle",
+    "layer0": "incubation:item/scrambled_eggs"
+  }
+}

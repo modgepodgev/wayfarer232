@@ -1,0 +1,11 @@
+{
+  "text": "Some Items, such as Magma Cream, Slime or [third] can be applied onto your tools to give them slight modifiers. Soap can be used to remove them.",
+  "categories": {
+    "wayfarer:progression": [
+      344,
+      48
+    ]
+  },
+  "dependencies": "wayfarer:progression/fully_upgrade_tool",
+  "unlocked": false
+}

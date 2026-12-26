@@ -1,0 +1,15 @@
+{
+  "title": "Shine on you",
+  "icon": "minecraft:diamond",
+  "categories": {
+    "wayfarer:magic": [
+      48,
+      -200
+    ]
+  },
+  "description": "Craft Enchanted Tools or Armor through Arcane Crafting",
+  "type": "achievement",
+  "dependencies": [
+    "wayfarer:magic/arcane_workbench"
+  ]
+}

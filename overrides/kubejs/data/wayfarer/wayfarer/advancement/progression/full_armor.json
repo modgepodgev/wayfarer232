@@ -1,0 +1,51 @@
+{
+  "title": "Suit Up",
+  "icon": "minecraft:iron_chestplate",
+  "categories": {
+    "wayfarer:progression": [
+      520,
+      136
+    ]
+  },
+  "dependencies": [
+    "wayfarer:progression/leather",
+    "wayfarer:progression/iron"
+  ],
+  "type": "feat",
+  "description": "Wear a full set of armor",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:tick",
+          "conditions": {
+            "player": [
+              {
+                "predicate": {
+                  "equipment": {
+                    "feet": {
+                      "items": "#minecraft:foot_armor"
+                    },
+                    "head": {
+                      "items": "#minecraft:head_armor"
+                    },
+                    "chest": {
+                      "items": "#minecraft:chest_armor"
+                    },
+                    "legs": {
+                      "items": "#minecraft:leg_armor"
+                    }
+                  }
+                },
+                "entity": "this",
+                "condition": "minecraft:entity_properties"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

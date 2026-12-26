@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+	"particle": "wayfarer:item/motley_grill_particle",
+    "layer0": "onion_onion:item/motley_grill"
+  }
+}

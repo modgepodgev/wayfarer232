@@ -1,0 +1,22 @@
+{
+  "title": "Keep on Keepin\u0027 On",
+  "description": "Craft and Wear a Rucksack, tripling your inventory\u0027s storage at the cost of your mobility. Then, fill it to brim.",
+  "type": "challenge",
+  "icon": "wayward:rucksack",
+  "categories": {
+    "wayfarer:progression": [
+      645,
+      117
+    ]
+  },
+  "dependencies": [
+    "wayfarer:progression/backpack"
+  ],
+  "steps": {
+    "trigger": {
+      "criteria": {},
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

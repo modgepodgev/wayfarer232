@@ -1,0 +1,11 @@
+{
+  "title": "Assembler",
+  "icon": "simulated:physics_assembler",
+  "categories": {
+    "wayfarer:technology": [
+      0,
+      144
+    ]
+  },
+  "dependencies": "wayfarer:technology/leaden_alloy"
+}

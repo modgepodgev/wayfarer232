@@ -1,0 +1,25 @@
+{
+  "name": "Deimos",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "WQaxNzFg",
+      "slug": "deimos",
+      "versionId": "HZWf6D78",
+      "versionNumber": "1.21.1-neoforge-2.9",
+      "filename": "deimos-1.21.1-neoforge-2.9.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/WQaxNzFg/versions/HZWf6D78/deimos-1.21.1-neoforge-2.9.jar",
+      "sha1": "f66d1056e4ae841e58a9e2a8c439f4d4aaeed18c",
+      "sha512": "5008054fe21199b7f6e9c65d91b31760e82968f5e2b5b4d12abfaedc75931363177bd7e3726a93c13ac14c432ea66b5c6a315fc9735e8cbc0aafdad3a76094ad",
+      "fileSize": 49650
+    }
+  },
+  "dependents": [
+    "NoajjpZQ"
+  ],
+  "clientSide": "optional",
+  "serverSide": "optional"
+}

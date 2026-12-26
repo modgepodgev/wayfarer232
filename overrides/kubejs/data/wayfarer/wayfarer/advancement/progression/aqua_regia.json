@@ -1,0 +1,52 @@
+{
+  "title": "Wondrous Solvents",
+  "type": "achievement",
+  "icon": "nomansland:aqua_regia",
+  "categories": {
+    "wayfarer:progression": [
+      424,
+      -104
+    ]
+  },
+  "dependencies": [
+    {
+      "id": "wayfarer:progression/cooking_pot",
+      "route": [
+        [
+          480,
+          -104
+        ]
+      ],
+      "type": "advancement"
+    },
+    {
+      "id": "wayfarer:progression/sulfur",
+      "route": [
+        [
+          368,
+          -104
+        ]
+      ],
+      "type": "advancement"
+    }
+  ],
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "nomansland:aqua_regia"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  },
+  "description": "Obtain Aqua Regia, an incredibly strong acid used to carve perfect gemstones"
+}

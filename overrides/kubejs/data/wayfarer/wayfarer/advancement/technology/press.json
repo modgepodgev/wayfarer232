@@ -1,0 +1,11 @@
+{
+  "title": "Press",
+  "icon": "create:mechanical_press",
+  "categories": {
+    "wayfarer:technology": [
+      144,
+      72
+    ]
+  },
+  "dependencies": "wayfarer:technology/power"
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Three of a Perfect Pair",
+  "icon": "wayfarer:grume",
+  "categories": {
+    "wayfarer:progression": [
+      800,
+      -40
+    ]
+  },
+  "dependencies": "wayfarer:progression/nether",
+  "description": "Obtain Grume, a substance used to seamlessly join things together;",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "wayfarer:grume"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

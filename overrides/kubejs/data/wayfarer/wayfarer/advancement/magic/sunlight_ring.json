@@ -1,0 +1,13 @@
+{
+  "title": "Sunlight Ring",
+  "icon": "wayfarer:sunlight_ring",
+  "categories": {
+    "wayfarer:magic": [
+      56,
+      86
+    ]
+  },
+  "dependencies": [
+    "wayfarer:progression/gold"
+  ]
+}

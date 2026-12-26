@@ -1,0 +1,11 @@
+{
+  "title": "Audio Circuit",
+  "icon": "wayfarer:audio_circuit",
+  "categories": {
+    "wayfarer:technology": [
+      96,
+      -40
+    ]
+  },
+  "dependencies": "wayfarer:technology/redstone_circuit"
+}

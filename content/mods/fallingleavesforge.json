@@ -1,0 +1,23 @@
+{
+  "name": "Falling Leaves (NeoForge/Forge)",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "2JAUNCL4",
+      "slug": "fallingleavesforge",
+      "versionId": "ZTfOTZtM",
+      "versionNumber": "1.21.1-2.6.0",
+      "filename": "fallingleaves-1.21.1-2.6.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/2JAUNCL4/versions/ZTfOTZtM/fallingleaves-1.21.1-2.6.0.jar",
+      "sha1": "c1ae4a2ca27be388d4c2fc75eff208059eaf4cc9",
+      "sha512": "96c300ebc2110b95c8315467ee7a5d123b9143461ebe0608e6201fe7fb18279e38b87d9fa5321640a394a8f37477c375fd98cac907b6fa9b02c4d6611c02c45c",
+      "fileSize": 153794
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

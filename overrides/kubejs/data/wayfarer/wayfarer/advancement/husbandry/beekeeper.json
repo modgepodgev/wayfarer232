@@ -1,0 +1,62 @@
+{
+  "title": "Sting Operation",
+  "description": "Craft a set of Beekeeper Armor to protect yourself from bug stings and bites",
+  "icon": "wayfarer:beekeeper_helmet",
+  "categories": {
+    "wayfarer:husbandry": [
+      88,
+      -96
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/bee_nest"
+  ],
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "skirt": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "wayfarer:beekeeper_leggings"
+              }
+            ]
+          }
+        },
+        "boots": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "wayfarer:beekeeper_boots"
+              }
+            ]
+          }
+        },
+        "hood": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "wayfarer:beekeeper_helmet"
+              }
+            ]
+          }
+        },
+        "tunic": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "wayfarer:beekeeper_chestplate"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

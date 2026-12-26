@@ -1,0 +1,47 @@
+{
+  "title": "Cheesed to Meet You",
+  "icon": "caverns_and_chasms:bone_flute",
+  "categories": {
+    "wayfarer:husbandry": [
+      -136,
+      0
+    ]
+  },
+  "description": "Use a Rotten Flesh block to tame a group of Rats and obtain a Bone Flute",
+  "dependencies": [
+    "wayfarer:husbandry/tame"
+  ],
+  "type": "feat",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "flute": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "caverns_and_chasms:bone_flute"
+              }
+            ]
+          }
+        },
+        "tamed": {
+          "trigger": "minecraft:tame_animal",
+          "conditions": {
+            "entity": [
+              {
+                "predicate": {
+                  "type": "caverns_and_chasms:rat"
+                },
+                "entity": "this",
+                "condition": "minecraft:entity_properties"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

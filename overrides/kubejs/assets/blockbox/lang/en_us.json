@@ -1,0 +1,13 @@
+{
+    "block.blockbox.golden_tiles": "Gold Tiles",
+    "block.blockbox.golden_pillar": "Gold Pillar",
+    "block.blockbox.golden_door": "Gold Door",
+    "block.blockbox.golden_trapdoor": "Gold Trapdoor",
+    "block.blockbox.golden_bars": "Gold Bars",
+    "block.blockbox.golden_bars_sliding_door": "Gold Bars Door",
+    "block.blockbox.golden_bricks": "Gold Bricks",
+    "block.blockbox.golden_brick_slab": "Gold Brick Slab",
+    "block.blockbox.golden_brick_stairs": "Gold Brick Stairs",
+    "block.clutternomore.blockbox.vertical_golden_brick_slab": "Vertical Gold Brick Slab",
+    "block.clutternomore.blockbox.golden_brick_step": "Gold Brick Step"
+}

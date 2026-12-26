@@ -1,0 +1,30 @@
+{
+  "title": "Fat Pockets",
+  "icon": "minecraft:bundle",
+  "categories": {
+    "wayfarer:progression": [
+      565,
+      168
+    ]
+  },
+  "dependencies": "wayfarer:progression/leather",
+  "description": "Obtain a Bundle",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "minecraft:bundle"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

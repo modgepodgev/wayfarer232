@@ -1,0 +1,23 @@
+{
+  "name": "Grabby Mobs",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "O6Sh7btX",
+      "slug": "grabby-mobs",
+      "versionId": "O5EBNQSg",
+      "versionNumber": "1.21.1-2.0-fabric+forge+neo",
+      "filename": "grabbymobs-1.21.1-2.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/O6Sh7btX/versions/O5EBNQSg/grabbymobs-1.21.1-2.0.jar",
+      "sha1": "6f1172f76c89912ef67a96f5becec363c0710ff3",
+      "sha512": "b94733aaf8ea0f1e2fb30cd78b572118a992a618fcc0c6ae0075e58fa668cd61215db0cef8a1783e3d71836cc444e0492e316fc5e1c0413ff2ae206e759e5232",
+      "fileSize": 62847
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

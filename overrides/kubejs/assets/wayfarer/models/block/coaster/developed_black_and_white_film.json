@@ -1,0 +1,6 @@
+{
+  "parent": "wayfarer:block/coaster/developed_film",
+  "textures": {
+    "film": "wayfarer:block/coaster/developed_black_and_white_film"
+  }
+}

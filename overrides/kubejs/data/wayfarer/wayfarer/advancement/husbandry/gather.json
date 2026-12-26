@@ -1,0 +1,38 @@
+{
+  "title": "Hunt and Gather",
+  "icon": "farmersdelight:flint_knife",
+  "categories": {
+    "wayfarer:husbandry": [
+      96,
+      0
+    ]
+  },
+  "description": "Harvest straw with a knife",
+  "dependencies": [
+    {
+      "id": "wayfarer:progression/flint_tool",
+      "connection": false,
+      "type": "advancement"
+    }
+  ],
+  "steps": [
+    {
+      "type": "single",
+      "trigger": {
+        "type": "criteria",
+        "criteria": {
+          "straw": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": "farmersdelight:straw"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

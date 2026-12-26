@@ -1,0 +1,25 @@
+{
+  "title": "Drink Everything",
+  "icon": "snowyspirit:eggnog",
+  "categories": {
+    "wayfarer:husbandry": [
+      -48,
+      216
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/drink_every_fermented_drink"
+  ],
+  "type": "challenge",
+  "description": "Drink everything that's potable, even if it's not good for you.",
+  "steps": [
+    {
+      "type": "counter",
+      "source": {
+        "type": "tracked",
+        "set": "consumed",
+        "tag": "wayfarer:potable"
+      }
+    }
+  ]
+}

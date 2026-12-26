@@ -1,0 +1,13 @@
+{
+  "text": "To avoid aggravating the bees when harvesting,\nplace a Campfire under them or use a Bee Smoker.",
+  "unlocked": false,
+  "categories": {
+    "wayfarer:husbandry": [
+      88,
+      -162
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/bee_nest"
+  ]
+}

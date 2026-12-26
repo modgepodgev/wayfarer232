@@ -1,0 +1,23 @@
+{
+  "name": "NewWorld",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "8XpQehpK",
+      "slug": "new_world",
+      "versionId": "VVBG6PwH",
+      "versionNumber": "2.1.0",
+      "filename": "newworld-neoforge-1.21.1-2.1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/8XpQehpK/versions/VVBG6PwH/newworld-neoforge-1.21.1-2.1.0.jar",
+      "sha1": "eba45ae03319c150896d60239fa6fd72e9f09ef6",
+      "sha512": "1cf597941e012344ff5cc5daa3b140f6a7f71f2e728e3b469f10c26e02ad35b03de87ba37e9924babba2fa1f76c402332417bd8382d0c6601f27a1debc007ae8",
+      "fileSize": 785743
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

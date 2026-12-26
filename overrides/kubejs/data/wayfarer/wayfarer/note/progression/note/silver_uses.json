@@ -1,0 +1,12 @@
+{
+  "text": "Silver is incredibly rare, most often found as loot.\nIt can be used to make weapons and armor to smite the undead.",
+  "categories": {
+    "wayfarer:progression": [
+      616,
+      -104
+    ]
+  },
+  "dependencies": [
+    "wayfarer:progression/silver"
+  ]
+}

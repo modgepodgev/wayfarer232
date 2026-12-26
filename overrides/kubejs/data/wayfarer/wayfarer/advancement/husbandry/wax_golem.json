@@ -1,0 +1,36 @@
+{
+  "categories": {
+    "wayfarer:husbandry": [
+      128,
+      -136
+    ]
+  },
+  "title": "Wax Golem",
+  "icon": "wayfarer:wax_block",
+  "description": "Build a Wax Golem to help tend to your Beehives",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "built": {
+          "trigger": "minecraft:summoned_entity",
+          "conditions": {
+            "entity": [
+              {
+                "predicate": {
+                  "type": "wayfarer:wax_golem"
+                },
+                "entity": "this",
+                "condition": "minecraft:entity_properties"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  },
+  "dependencies": [
+    "wayfarer:husbandry/bee_nest"
+  ]
+}

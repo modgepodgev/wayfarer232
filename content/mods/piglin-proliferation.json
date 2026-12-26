@@ -1,0 +1,23 @@
+{
+  "name": "Piglin Proliferation",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "iRE67WIn",
+      "slug": "piglin-proliferation",
+      "versionId": "ErOncGme",
+      "versionNumber": "2.0.16",
+      "filename": "piglinproliferation-1.21.1-2.0.16.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/iRE67WIn/versions/ErOncGme/piglinproliferation-1.21.1-2.0.16.jar",
+      "sha1": "796da3c70e43c5fec367059f3bd898cea18afd63",
+      "sha512": "f8deaed4d6a6df0af9294fa04b6d14c34f3b7c26e7f80179ef408a844e088d9473d8e952268bcd33f1f3284fc8a43fdaaf4bb94ac92ba25e8b3d5d908ef7cdeb",
+      "fileSize": 2502508
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

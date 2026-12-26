@@ -1,0 +1,12 @@
+{
+  "title": "Drill",
+  "icon": "create:mechanical_drill",
+  "type": "achievement",
+  "categories": {
+    "wayfarer:technology": [
+      144,
+      24
+    ]
+  },
+  "dependencies": "wayfarer:technology/power"
+}

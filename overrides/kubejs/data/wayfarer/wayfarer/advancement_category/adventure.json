@@ -1,0 +1,9 @@
+{
+  "title": "Adventure",
+  "icon": "minecraft:spyglass",
+  "position": [
+    0,
+    64
+  ],
+  "unlockable": false
+}

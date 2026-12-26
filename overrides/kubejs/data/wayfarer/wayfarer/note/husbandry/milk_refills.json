@@ -1,0 +1,13 @@
+{
+  "text": "Milk refills...",
+  "categories": {
+    "wayfarer:husbandry": [
+      192,
+      120
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/milk_cow"
+  ],
+  "unlocked": false
+}

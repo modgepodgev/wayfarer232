@@ -1,0 +1,25 @@
+{
+  "title": "Crafting Problem",
+  "description": "Drink every Fermented Drink from the Keg",
+  "type": "challenge",
+  "icon": "brewinandchewin:beer",
+  "categories": {
+    "wayfarer:husbandry": [
+      -48,
+      168
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/keg"
+  ],
+  "steps": [
+    {
+      "type": "counter",
+      "source": {
+        "type": "tracked",
+        "set": "consumed",
+        "tag": "brewinandchewin:fermented_drinks"
+      }
+    }
+  ]
+}

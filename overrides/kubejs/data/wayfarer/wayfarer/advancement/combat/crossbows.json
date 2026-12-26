@@ -1,0 +1,12 @@
+{
+  "title": "Crossbows",
+  "icon": "wayfarer:arbalest",
+  "categories": {
+    "wayfarer:combat": [
+      41,
+      97
+    ]
+  },
+  "description": "Get all the crossbows",
+  "type": "achievement"
+}

@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/short_grass"
+      },
+      {
+        "model": "wayfarer:block/short_grass_red"
+      },
+      {
+        "model": "wayfarer:block/short_grass_red_intense"
+      },
+      {
+        "model": "wayfarer:block/short_grass_yellow"
+      },
+      {
+        "model": "wayfarer:block/short_grass_yellow_intense"
+      },
+      {
+        "model": "wayfarer:block/short_grass_green"
+      },
+      {
+        "model": "wayfarer:block/short_grass_green_intense"
+      }
+    ]
+  }
+}

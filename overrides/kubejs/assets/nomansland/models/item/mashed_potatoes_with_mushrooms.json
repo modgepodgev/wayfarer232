@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+	"particle": "wayfarer:item/mashed_potatoes_with_mushrooms_particle",
+    "layer0": "nomansland:item/mashed_potatoes_with_mushrooms"
+  }
+}

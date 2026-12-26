@@ -1,0 +1,36 @@
+{
+    "item.create.copper_diving_helmet": "Diving Helmet",
+    "item.create.copper_diving_boots": "Diving Boots",
+    "item.create.copper_backtank": "Backtank",
+    "block.create.copper_backtank": "Backtank",
+
+    
+    "block.create.copper_door": "Copper Sliding Door",
+    "block.create.andesite_ladder": "Metal Ladder",
+
+    "item.create.wheat_flour": "Flour",
+
+    "item.create.propeller": "Fan",
+
+    "item.create.cardboard_sword": "Rubber Mallet",
+
+    "item.create.andesite_alloy": "Leaden Alloy",
+    "block.create.andesite_alloy_block": "Block of Leaden Alloy",
+    
+    "block.create.andesite_funnel": "Funnel",
+    "block.create.andesite_tunnel": "Tunnel",
+
+    "item.create.potato_cannon": "Hand Cannon",
+
+    "item.create.iron_sheet": "Iron Plate",
+    "item.create.golden_sheet": "Gold Plate",
+    "item.create.copper_sheet": "Copper Plate",
+
+    "block.create.andesite_door": "Wooden Sliding Door",
+    "block.create.andesite_casing": "Treated Wood",
+    "block.create.brass_casing": "Industrial Plating",
+    
+    "item.create.cardboard_package": "Box",
+
+    "block.create.peculiar_bell": "Antique Bell"
+}

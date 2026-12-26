@@ -1,0 +1,26 @@
+{
+  "title": "Solve et Coagula",
+  "icon": "minecraft:brewing_stand",
+  "categories": {
+    "wayfarer:progression": [
+      672,
+      -128
+    ]
+  },
+  "type": "achievement",
+  "dependencies": [
+    "wayfarer:progression/phlogiston"
+  ],
+  "description": "Brew a potion using a Brewing Stand",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:brewed_potion"
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

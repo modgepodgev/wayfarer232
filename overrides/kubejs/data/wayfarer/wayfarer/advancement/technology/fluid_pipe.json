@@ -1,0 +1,11 @@
+{
+  "title": "Beware the Pipeline",
+  "icon": "wayfarer:fluid_pipe",
+  "categories": {
+    "wayfarer:technology": [
+      56,
+      -216
+    ]
+  },
+  "dependencies": "wayfarer:technology/hermetic_alloy"
+}

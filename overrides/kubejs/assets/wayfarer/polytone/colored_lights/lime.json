@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "caverns_and_chasms:lime_sparkler"
+  ],
+  "colored_light": {
+    "color": "#86cc26",
+    "brightness": 0.8
+  }
+}

@@ -1,0 +1,88 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made by Farcr",
+	"parent": "wayfarer:item/template_shield",
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "wayfarer:item/bronze_shield"
+	},
+	"elements": [
+		{
+			"from": [7, 5, 8],
+			"to": [9, 11, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [3, 5, 8]},
+			"faces": {
+				"north": {"uv": [1.5, 5, 2, 6.5], "texture": "#0"},
+				"east": {"uv": [0, 5, 1.5, 6.5], "texture": "#0"},
+				"south": {"uv": [3.5, 5, 4, 6.5], "texture": "#0"},
+				"west": {"uv": [2, 5, 3.5, 6.5], "texture": "#0"},
+				"up": {"uv": [2, 5, 1.5, 3.5], "texture": "#0"},
+				"down": {"uv": [2.5, 3.5, 2, 5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [0, 2, 6],
+			"to": [16, 14, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 6]},
+			"faces": {
+				"north": {"uv": [0.5, 0.5, 4.5, 3.5], "texture": "#0"},
+				"east": {"uv": [0, 0.5, 0.5, 3.5], "texture": "#0"},
+				"south": {"uv": [5, 0.5, 9, 3.5], "texture": "#0"},
+				"west": {"uv": [4.5, 0.5, 5, 3.5], "texture": "#0"},
+				"up": {"uv": [4.5, 0.5, 0.5, 0], "texture": "#0"},
+				"down": {"uv": [8.5, 0, 4.5, 0.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [2, 14, 6],
+			"to": [14, 16, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 13, 6]},
+			"faces": {
+				"north": {"uv": [0.5, 7, 3.5, 7.5], "texture": "#0"},
+				"east": {"uv": [0, 7, 0.5, 7.5], "texture": "#0"},
+				"south": {"uv": [4, 7, 7, 7.5], "texture": "#0"},
+				"west": {"uv": [3.5, 7, 4, 7.5], "texture": "#0"},
+				"up": {"uv": [3.5, 7, 0.5, 6.5], "texture": "#0"},
+				"down": {"uv": [6.5, 6.5, 3.5, 7], "texture": "#0"}
+			}
+		},
+		{
+			"from": [2, 0, 6],
+			"to": [14, 2, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -1, 6]},
+			"faces": {
+				"north": {"uv": [0.5, 8, 3.5, 8.5], "texture": "#0"},
+				"east": {"uv": [0, 8, 0.5, 8.5], "texture": "#0"},
+				"south": {"uv": [4, 8, 7, 8.5], "texture": "#0"},
+				"west": {"uv": [3.5, 8, 4, 8.5], "texture": "#0"},
+				"up": {"uv": [3.5, 8, 0.5, 7.5], "texture": "#0"},
+				"down": {"uv": [6.5, 7.5, 3.5, 8], "texture": "#0"}
+			}
+		},
+		{
+			"from": [6, 6, 5],
+			"to": [10, 10, 6],
+			"rotation": {"angle": 0, "axis": "y", "origin": [6, 6, 4]},
+			"faces": {
+				"north": {"uv": [2.75, 3.75, 3.75, 4.75], "texture": "#0"},
+				"east": {"uv": [2.5, 3.75, 2.75, 4.75], "texture": "#0"},
+				"south": {"uv": [4, 3.75, 5, 4.75], "texture": "#0"},
+				"west": {"uv": [3.75, 3.75, 4, 4.75], "texture": "#0"},
+				"up": {"uv": [3.75, 3.75, 2.75, 3.5], "texture": "#0"},
+				"down": {"uv": [4.75, 3.5, 3.75, 3.75], "texture": "#0"}
+			}
+		}
+	],
+	"overrides": [
+		{"predicate": {"blocking": 1}, "model": "minecraft:item/shield_blocking"}
+	],
+	"groups": [
+		{
+			"name": "group",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2, 3, 4]
+		}
+	]
+}

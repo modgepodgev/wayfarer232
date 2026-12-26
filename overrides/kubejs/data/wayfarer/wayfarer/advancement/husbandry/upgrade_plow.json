@@ -1,0 +1,35 @@
+{
+  "title": "Serious Dedication",
+  "icon": "minecraft:iron_hoe",
+  "categories": {
+    "wayfarer:husbandry": [
+      264,
+      0
+    ]
+  },
+  "description": "Upgrade a Plow to its maximum level [+III]",
+  "type": "feat",
+  "hidden": true,
+  "dependencies": [
+    "wayfarer:husbandry/plant_seed"
+  ],
+  "steps": [
+    {
+      "type": "single",
+      "trigger": {
+        "type": "criteria",
+        "criteria": {
+          "upgraded": {
+            "trigger": "wayfarer:upgraded_item",
+            "conditions": {
+              "item": {
+                "items": "minecraft:iron_hoe"
+              },
+              "level": 3
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Black Disillusionment",
+  "icon": "minecraft:nether_star",
+  "categories": {
+    "wayfarer:magic": [
+      90,
+      -84
+    ]
+  },
+  "description": "Defeat a Wither and obtain the Arcane Prism in its ribcage",
+  "type": "challenge"
+}

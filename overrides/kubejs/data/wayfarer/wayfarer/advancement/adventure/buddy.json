@@ -1,0 +1,14 @@
+{
+  "title": "Friend of a Friend",
+  "icon": "minecraft:red_mushroom",
+  "description": "Find some company for the Friend Moon",
+  "type": "challenge",
+  "categories": {
+    "wayfarer:adventure": [
+      738,
+      -220
+    ]
+  },
+  "dependencies": "wayfarer:adventure/friend_moon",
+  "hidden": true
+}

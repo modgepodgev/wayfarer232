@@ -1,0 +1,6 @@
+{
+  "parent": "wayfarer:block/coaster/film_roll",
+  "textures": {
+    "film": "wayfarer:block/coaster/color_film"
+  }
+}

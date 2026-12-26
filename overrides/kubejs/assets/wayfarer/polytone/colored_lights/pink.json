@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "caverns_and_chasms:pink_sparkler"
+  ],
+  "colored_light": {
+    "color": "#ff7daa",
+    "brightness": 0.8
+  }
+}

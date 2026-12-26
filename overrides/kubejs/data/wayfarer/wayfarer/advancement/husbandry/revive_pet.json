@@ -1,0 +1,32 @@
+{
+  "title": "Frankenweenie",
+  "icon": "pet_cemetery:pet_collar",
+  "categories": {
+    "wayfarer:husbandry": [
+      -168,
+      0
+    ]
+  },
+  "dependencies": [
+    {
+      "id": "wayfarer:husbandry/tame",
+      "connection": false,
+      "type": "advancement"
+    }
+  ],
+  "type": "challenge",
+  "hidden": true,
+  "steps": [
+    {
+      "type": "single",
+      "trigger": {
+        "type": "criteria",
+        "criteria": {
+          "revived": {
+            "trigger": "pet_cemetery:respawned_pet"
+          }
+        }
+      }
+    }
+  ]
+}

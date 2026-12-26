@@ -1,0 +1,20 @@
+{
+  "title": "Dull Iron Ring",
+  "icon": "wayfarer:dull_iron_ring",
+  "categories": {
+    "wayfarer:adventure": [
+      696,
+      144
+    ]
+  },
+  "dependencies": {
+    "id": "wayfarer:adventure/ring",
+    "route": [
+      [
+        728,
+        144
+      ]
+    ],
+    "type": "advancement"
+  }
+}

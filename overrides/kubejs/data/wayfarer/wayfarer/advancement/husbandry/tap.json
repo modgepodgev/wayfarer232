@@ -1,0 +1,27 @@
+{
+  "categories": {
+    "wayfarer:husbandry": [
+      0,
+      64
+    ]
+  },
+  "dependencies": {
+    "id": "wayfarer:progression/iron",
+    "connection": false,
+    "type": "advancement"
+  },
+  "title": "Tree Juice",
+  "icon": "nomansland:tap",
+  "description": "Use a Tap to collect a Tree\u0027s bounties.",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "tapped": {
+          "trigger": "wayfarer:tapped_tree"
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

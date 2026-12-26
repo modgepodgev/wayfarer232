@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#minecraft:sculk_replaceable",
+    "wayfarer:bone"
+  ],
+  "remove": [
+    "minecraft:tuff"
+  ]
+}

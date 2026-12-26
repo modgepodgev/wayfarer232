@@ -1,0 +1,30 @@
+{
+  "targets": [
+    "minecraft:pearlescent_froglight",
+    "minecraft:small_amethyst_bud",
+    "minecraft:medium_amethyst_bud",
+    "minecraft:large_amethyst_bud",
+    "minecraft:amethyst_cluster",
+    "minecraft:crying_obsidian",
+    "minecraft:respawn_anchor",
+    "minecraft:nether_portal",
+    "wayfarer:rift_torch",
+    "wayfarer:rift_wall_torch",
+    "wayfarer:sconce_rift_torch",
+    "wayfarer:sconce_rift_wall_torch",
+    "wayfarer:sconce_rift_torch_lever",
+    "wayfarer:rift_lantern",
+    "wayfarer:rift_campfire",
+    "wayfarer:rift_brazier",
+    "wayfarer:rift_stone_brazier",
+    "wayfarer:rift_fire",
+    "wayfarer:rift_light_bulb",
+    "wayfarer:rift_cage_light_bulb",
+    "wayfarer:shaded_rift_light_bulb",
+    "blocksabound:cold_fluorescent_tube"
+  ],
+  "colored_light": {
+    "color": "#f9bac7",
+    "brightness": 1.0
+  }
+}

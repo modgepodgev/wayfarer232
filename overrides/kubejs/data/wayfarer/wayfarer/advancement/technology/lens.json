@@ -1,0 +1,10 @@
+{
+  "title": "Lens",
+  "icon": "wayfarer:lens",
+  "categories": {
+    "wayfarer:technology": [
+      704,
+      183
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Tantalizing Treat",
+  "icon": "nomansland:pear",
+  "categories": {
+    "wayfarer:husbandry": [
+      0,
+      -56
+    ]
+  },
+  "description": "Pick Fruit from a special Tree.",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "picked": {
+          "trigger": "wayfarer:harvested_block",
+          "conditions": {
+            "block": "#wayfarer:tree_fruits"
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

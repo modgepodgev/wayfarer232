@@ -1,0 +1,59 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made by Farcr",
+	"parent": "wayfarer:item/template_shield_blocking",
+	"texture_size": [64, 64],
+	"textures": {
+		"texture": "wayfarer:item/plank_shield"
+	},
+	"elements": [
+		{
+			"from": [6.49, 5.49, 8.49],
+			"to": [9.51, 10.51, 13.51],
+			"rotation": {"angle": 0, "axis": "y", "origin": [3, 5, 9]},
+			"faces": {
+				"north": {"uv": [8, 2, 8.5, 3], "texture": "#texture"},
+				"east": {"uv": [7, 2, 8, 3], "texture": "#texture"},
+				"south": {"uv": [9.5, 2, 10, 3], "texture": "#texture"},
+				"west": {"uv": [8.5, 2, 9.5, 3], "texture": "#texture"},
+				"up": {"uv": [8.5, 2, 8, 1], "texture": "#texture"},
+				"down": {"uv": [9, 1, 8.5, 2], "texture": "#texture"}
+			}
+		},
+		{
+			"from": [2, 0, 7],
+			"to": [14, 15, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-1, 0, 7]},
+			"faces": {
+				"north": {"uv": [0.5, 0.5, 3.5, 4.25], "texture": "#texture"},
+				"east": {"uv": [0, 0.5, 0.5, 4.25], "texture": "#texture"},
+				"south": {"uv": [4, 0.5, 7, 4.25], "texture": "#texture"},
+				"west": {"uv": [3.5, 0.5, 4, 4.25], "texture": "#texture"},
+				"up": {"uv": [3.5, 0.5, 0.5, 0], "texture": "#texture"},
+				"down": {"uv": [6.5, 0, 3.5, 0.5], "texture": "#texture"}
+			}
+		},
+		{
+			"from": [2, 15, 7],
+			"to": [14, 17, 7],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 15, 7]},
+			"faces": {
+				"north": {"uv": [7, 0, 10, 0.5], "texture": "#texture"},
+				"south": {"uv": [10, 0, 13, 0.5], "texture": "#texture"}
+			}
+		},
+		{
+			"from": [2, -2, 7],
+			"to": [14, 0, 7],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, -2, 7]},
+			"faces": {
+				"north": {"uv": [7, 0.5, 10, 1], "texture": "#texture"},
+				"south": {"uv": [10, 0.5, 13, 1], "texture": "#texture"}
+			}
+		}
+	],
+	"overrides": [
+		{"predicate": {"blocking": 1}, "model": "shieldexp:item/wooden_shield_blocking"}
+	],
+	"display": {}
+}

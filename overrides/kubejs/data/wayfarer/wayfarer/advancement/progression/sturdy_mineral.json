@@ -1,0 +1,31 @@
+{
+  "title": "Progressive Rocks",
+  "icon": "supplementaries:slidy_block",
+  "categories": {
+    "wayfarer:progression": [
+      160,
+      96
+    ]
+  },
+  "dependencies": "wayfarer:progression/bone_pick",
+  "type": "achievement",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "supplementaries:slidy_block"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  },
+  "description": "Obtain Sturdy Mineral, a crudely alloyed rock used in crafting reliable implements"
+}

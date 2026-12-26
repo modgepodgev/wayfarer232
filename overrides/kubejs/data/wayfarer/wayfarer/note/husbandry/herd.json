@@ -1,0 +1,13 @@
+{
+  "text": "An Allay-Calling Bell can be used to easily herd animals.\nInteract with an Animal while holding the bell and its favourite food in your Inventory.",
+  "categories": {
+    "wayfarer:husbandry": [
+      232,
+      56
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/breed"
+  ],
+  "unlocked": false
+}

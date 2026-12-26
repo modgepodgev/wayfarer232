@@ -1,0 +1,11 @@
+{
+  "title": "Spyglass",
+  "icon": "minecraft:spyglass",
+  "categories": {
+    "wayfarer:technology": [
+      736,
+      183
+    ]
+  },
+  "dependencies": "wayfarer:technology/lens"
+}

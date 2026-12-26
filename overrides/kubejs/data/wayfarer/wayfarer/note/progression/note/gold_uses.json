@@ -1,0 +1,12 @@
+{
+  "text": "Gold is commonly found underground, and can be used for all manners of healing-related recipes.\nIts tools can harvest blocks as they are, through their silky touch.",
+  "categories": {
+    "wayfarer:progression": [
+      560,
+      -104
+    ]
+  },
+  "dependencies": [
+    "wayfarer:progression/gold"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "text": "Orpiment is a rare and valuable mineral within Sulfur Ore used to make Aqua Regia.",
+  "unlocked": false,
+  "categories": {
+    "wayfarer:progression": [
+      368,
+      -84
+    ]
+  },
+  "dependencies": [
+    "wayfarer:progression/sulfur"
+  ]
+}

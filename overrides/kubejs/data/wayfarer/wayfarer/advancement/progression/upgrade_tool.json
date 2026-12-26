@@ -1,0 +1,36 @@
+{
+  "title": "Getting an Upgrade",
+  "type": "achievement",
+  "icon": "wayfarer:anvil",
+  "categories": {
+    "wayfarer:progression": [
+      368,
+      48
+    ]
+  },
+  "dependencies": [
+    "wayfarer:progression/hammer",
+    {
+      "id": "wayfarer:progression/bronze",
+      "route": [
+        [
+          368,
+          11
+        ]
+      ],
+      "type": "advancement"
+    }
+  ],
+  "description": "Upgrade your Equipment in an Anvil",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "upgraded": {
+          "trigger": "wayfarer:upgraded_item"
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

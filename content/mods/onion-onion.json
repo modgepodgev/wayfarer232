@@ -1,0 +1,23 @@
+{
+  "name": "Onion Onion",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "vC6rKlKN",
+      "slug": "onion-onion",
+      "versionId": "63lPJNSe",
+      "versionNumber": "3.1.1",
+      "filename": "oniononion-3.1.1+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/vC6rKlKN/versions/63lPJNSe/oniononion-3.1.1%2B1.21.1-neoforge.jar",
+      "sha1": "5b9e754051737304281f1a156633f1ee2d83be35",
+      "sha512": "74cb1d4525f7254c65b7b6ec7492690d441607255f3bdd97fa0a988726dcd073d4a37b142dbd8e5f3f730b26405541b72cfab92b0bd2ef3b6500be1f71472561",
+      "fileSize": 1780442
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

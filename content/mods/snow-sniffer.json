@@ -1,0 +1,23 @@
+{
+  "name": "Snowy Sniffer",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "DbtUGm3z",
+      "slug": "snow-sniffer",
+      "versionId": "TEDuIG7H",
+      "versionNumber": "1.0.0",
+      "filename": "snowysniffer-neoforge-1.21.1-1.0.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/DbtUGm3z/versions/TEDuIG7H/snowysniffer-neoforge-1.21.1-1.0.0.jar",
+      "sha1": "a61ddfa378b82028013d07da94b595e0465f91a0",
+      "sha512": "2ba146e35fe04e5cbe2c56970cbbb59d0d0a0acf8050e424d49b3b6850f65656aaeccf2ba5cadbd9c8dd71e476e7d8c8e3ba4a63c300ebb3b599406697bb9204",
+      "fileSize": 24181
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

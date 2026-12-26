@@ -1,0 +1,22 @@
+{
+  "title": "Best Friends Forever",
+  "icon": "minecraft:lead",
+  "categories": {
+    "wayfarer:husbandry": [
+      -96,
+      0
+    ]
+  },
+  "description": "Tame an animal",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "tamed": {
+          "trigger": "minecraft:tame_animal"
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Llama Steeds",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "VmkAInWR",
+      "slug": "llama-steeds",
+      "versionId": "WzZWr5VA",
+      "versionNumber": "2024.08.08",
+      "filename": "llamasteeds-neoforge-2024.08.08.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/VmkAInWR/versions/WzZWr5VA/llamasteeds-neoforge-2024.08.08.jar",
+      "sha1": "810458de4b5e1778715232fa7ce10fcd8b01a8c3",
+      "sha512": "716334d387c78994d5b4404b26c69245b441daf527038607097f063c1a82e15529d969c4383c97ccef9e51907fda8254ed7dfd9ba5b7d26d189d6dd8cb3c8534",
+      "fileSize": 42793
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

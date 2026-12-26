@@ -1,0 +1,22 @@
+{
+  "title": "Leaden Alloy",
+  "icon": "create:andesite_alloy",
+  "categories": {
+    "wayfarer:technology": [
+      0,
+      72
+    ]
+  },
+  "dependencies": [
+    {
+      "id": "wayfarer:progression/iron",
+      "connection": false,
+      "type": "advancement"
+    },
+    {
+      "id": "wayfarer:technology/lead",
+      "connection": false,
+      "type": "advancement"
+    }
+  ]
+}

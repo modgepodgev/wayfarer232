@@ -1,0 +1,15 @@
+{
+  "targets": [
+    "minecraft:redstone_torch",
+    "minecraft:redstone_wall_torch",
+    "minecraft:redstone_ore",
+    "minecraft:deepslate_redstone_ore",
+    "blocksabound:redstone_light_bulb",
+    "blocksabound:redstone_cage_light_bulb",
+    "blocksabound:shaded_redstone_light_bulb"
+  ],
+  "colored_light": {
+    "color": "#ff8c69",
+    "brightness": 1
+  }
+}

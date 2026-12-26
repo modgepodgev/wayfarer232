@@ -1,0 +1,33 @@
+{
+  "categories": {
+    "wayfarer:husbandry": [
+      -136,
+      120
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/keg"
+  ],
+  "title": "Wine",
+  "icon": "brewinandchewin:red_wine",
+  "steps": [
+    {
+      "type": "single",
+      "trigger": {
+        "type": "criteria",
+        "criteria": {
+          "obtained": {
+            "trigger": "inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": "#brewinandchewin:wines"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

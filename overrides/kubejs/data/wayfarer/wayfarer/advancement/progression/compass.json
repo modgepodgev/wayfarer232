@@ -1,0 +1,30 @@
+{
+  "title": "Never Eat Soggy Waffles",
+  "icon": "minecraft:compass",
+  "categories": {
+    "wayfarer:progression": [
+      520,
+      -152
+    ]
+  },
+  "dependencies": "wayfarer:progression/magnetite",
+  "description": "Craft a Compass to better navigate the world around you",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "minecraft:compass"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

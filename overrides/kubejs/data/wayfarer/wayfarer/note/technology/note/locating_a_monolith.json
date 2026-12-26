@@ -1,0 +1,10 @@
+{
+  "text": "Titanium Ore can rarely be found underground in arrow formations pointing to a much larger Monolith deposit.\nA Rare Earth Detector can be used to find Titanium.",
+  "categories": {
+    "wayfarer:technology": [
+      128,
+      176
+    ]
+  },
+  "dependencies": "wayfarer:technology/titanium"
+}

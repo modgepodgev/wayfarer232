@@ -1,0 +1,12 @@
+{
+  "title": "Trident",
+  "icon": "minecraft:trident",
+  "type": "feat",
+  "categories": {
+    "wayfarer:adventure": [
+      486,
+      68
+    ]
+  },
+  "hidden": true
+}

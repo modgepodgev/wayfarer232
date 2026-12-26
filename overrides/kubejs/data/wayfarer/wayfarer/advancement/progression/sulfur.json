@@ -1,0 +1,41 @@
+{
+  "title": "The King in Yellow",
+  "icon": "nomansland:sulfur",
+  "categories": {
+    "wayfarer:progression": [
+      368,
+      -48
+    ]
+  },
+  "dependencies": [
+    {
+      "id": "wayfarer:progression/bronze",
+      "route": [
+        [
+          368,
+          -16
+        ]
+      ],
+      "type": "advancement"
+    }
+  ],
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "nomansland:sulfur"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  },
+  "description": "Obtain Sulfur, a powerful yet toxic alchemical implement"
+}

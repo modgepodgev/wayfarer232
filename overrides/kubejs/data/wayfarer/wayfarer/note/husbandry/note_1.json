@@ -1,0 +1,12 @@
+{
+  "text": "Use a Bone Pick to till the ground into Farmland",
+  "categories": {
+    "wayfarer:husbandry": [
+      184,
+      0
+    ]
+  },
+  "dependencies": [
+    "wayfarer:husbandry/plant_seed"
+  ]
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "inputs": [
+      "supplementaries:pedestal"
+    ],
+    "output": "wayfarer:altar",
+    "keep_states": true,
+    "keep_nbt": true
+  }
+]

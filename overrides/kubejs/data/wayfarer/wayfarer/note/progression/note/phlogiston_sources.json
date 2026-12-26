@@ -1,0 +1,10 @@
+{
+  "text": "Phlogiston can be obtained by mining its growths in the Lava Lakes, or by dismantling Blazes.",
+  "categories": {
+    "wayfarer:progression": [
+      761,
+      -97
+    ]
+  },
+  "dependencies": "wayfarer:progression/phlogiston"
+}

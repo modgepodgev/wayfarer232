@@ -1,0 +1,42 @@
+{
+  "categories": {
+    "wayfarer:progression": [
+      480,
+      -48
+    ],
+    "wayfarer:husbandry": [
+      48,
+      96
+    ]
+  },
+  "dependencies": [
+    "wayfarer:progression/iron",
+    {
+      "id": "wayfarer:progression/wax",
+      "connection": false,
+      "type": "advancement"
+    }
+  ],
+  "title": "Want to cook?",
+  "icon": "farmersdelight:cooking_pot",
+  "type": "achievement",
+  "description": "Craft a Cooking Pot to treat yourself to a proper meal",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "farmersdelight:cooking_pot"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

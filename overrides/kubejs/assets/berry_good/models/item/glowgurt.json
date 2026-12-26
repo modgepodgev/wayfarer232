@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+	"particle": "wayfarer:item/glowgurt_particle",
+    "layer0": "berry_good:item/glowgurt"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Redstone Gauge",
+  "icon": "wayfarer:redstone_gauge",
+  "categories": {
+    "wayfarer:technology": [
+      56,
+      -160
+    ]
+  },
+  "dependencies": "wayfarer:technology/redstone"
+}

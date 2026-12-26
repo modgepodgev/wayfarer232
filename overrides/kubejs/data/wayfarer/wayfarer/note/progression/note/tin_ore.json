@@ -1,0 +1,10 @@
+{
+  "text": "Tin is found in small clusters above sea level.",
+  "categories": {
+    "wayfarer:progression": [
+      200,
+      -72
+    ]
+  },
+  "dependencies": "wayfarer:progression/tin"
+}

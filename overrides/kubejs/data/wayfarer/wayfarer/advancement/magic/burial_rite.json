@@ -1,0 +1,11 @@
+{
+  "title": "Forbidden Knowledge",
+  "icon": "newworld:illager_tome",
+  "categories": {
+    "wayfarer:magic": [
+      164,
+      -156
+    ]
+  },
+  "description": "Obtain a Tome of Burial Rites"
+}

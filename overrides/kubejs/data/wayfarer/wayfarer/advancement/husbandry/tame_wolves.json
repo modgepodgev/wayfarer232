@@ -1,0 +1,25 @@
+{
+  "title": "The Whole Pack",
+  "icon": "minecraft:bone",
+  "categories": {
+    "wayfarer:husbandry": [
+      -152,
+      32
+    ]
+  },
+  "description": "Tame every Wolf variant",
+  "dependencies": [
+    "wayfarer:husbandry/tame"
+  ],
+  "type": "challenge",
+  "steps": [
+    {
+      "type": "counter",
+      "source": {
+        "type": "tracked",
+        "set": "tamed_wolves",
+        "tag": "wayfarer:tameable_wolves"
+      }
+    }
+  ]
+}

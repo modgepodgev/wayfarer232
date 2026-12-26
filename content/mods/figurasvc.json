@@ -1,0 +1,23 @@
+{
+  "name": "FiguraSVC",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "zDF68701",
+      "slug": "figurasvc",
+      "versionId": "PC7k5Uqx",
+      "versionNumber": "2.0.1+1.21.1",
+      "filename": "figurasvc-2.0.1+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/zDF68701/versions/PC7k5Uqx/figurasvc-2.0.1%2B1.21.1.jar",
+      "sha1": "3968137850568ef299670ef42a2ab659c090757d",
+      "sha512": "7f5241eac4beef2a371ddb509ccc53c2bbce194575d7b2406ddf12f950731dcba64919ed15db2416ea48415d5f59a94c5f80da8e21990721c0b86f44223cf3bd",
+      "fileSize": 16270
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

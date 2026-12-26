@@ -1,0 +1,30 @@
+{
+  "title": "Magnets, buddy!",
+  "icon": "wayfarer:magnetite",
+  "categories": {
+    "wayfarer:progression": [
+      520,
+      -104
+    ]
+  },
+  "dependencies": "wayfarer:progression/iron",
+  "description": "Obtain Magnetite, a rare formation of Iron Ore.",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "wayfarer:magnetite"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

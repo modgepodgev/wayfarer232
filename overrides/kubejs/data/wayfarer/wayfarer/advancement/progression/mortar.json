@@ -1,0 +1,39 @@
+{
+  "title": "Dust to Dust",
+  "icon": "wayfarer:mortar",
+  "categories": {
+    "wayfarer:progression": [
+      256,
+      136
+    ]
+  },
+  "dependencies": {
+    "id": "wayfarer:progression/sturdy_mineral",
+    "route": [
+      [
+        160,
+        136
+      ]
+    ],
+    "type": "advancement"
+  },
+  "description": "Craft a Mortar and Pestle",
+  "steps": {
+    "trigger": {
+      "criteria": {
+        "done": {
+          "trigger": "minecraft:inventory_changed",
+          "conditions": {
+            "items": [
+              {
+                "items": "wayfarer:mortar"
+              }
+            ]
+          }
+        }
+      },
+      "type": "criteria"
+    },
+    "type": "single"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "categories": {
+    "wayfarer:progression": [
+      413,
+      0
+    ]
+  },
+  "dependencies": [
+    "wayfarer:progression/bloomery"
+  ],
+  "text": "Iron is found in rare massive veins below the surface.\n\nA Bloomery can be used to smelt Iron, simply insert Coal and Raw Iron and ignite it."
+}

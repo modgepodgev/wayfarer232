@@ -1,0 +1,10 @@
+{
+  "title": "Briar",
+  "icon": "wayfarer:silver_briar",
+  "categories": {
+    "wayfarer:combat": [
+      -20,
+      13
+    ]
+  }
+}
