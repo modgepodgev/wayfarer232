@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "WQaxNzFg",
       "slug": "deimos",
-      "versionId": "HZWf6D78",
-      "versionNumber": "1.21.1-neoforge-2.9",
-      "filename": "deimos-1.21.1-neoforge-2.9.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/WQaxNzFg/versions/HZWf6D78/deimos-1.21.1-neoforge-2.9.jar",
-      "sha1": "f66d1056e4ae841e58a9e2a8c439f4d4aaeed18c",
-      "sha512": "5008054fe21199b7f6e9c65d91b31760e82968f5e2b5b4d12abfaedc75931363177bd7e3726a93c13ac14c432ea66b5c6a315fc9735e8cbc0aafdad3a76094ad",
-      "fileSize": 49650
+      "versionId": "fRE9N85E",
+      "versionNumber": "1.21.1-neoforge-3",
+      "filename": "deimos-1.21.1-neoforge-3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/WQaxNzFg/versions/fRE9N85E/deimos-1.21.1-neoforge-3.jar",
+      "sha1": "e149e2254829c5573de7e58bc6f8b0532d9b514a",
+      "sha512": "2eb938a276b0075d22abdb5bda6128a0ca70d1e8a21008a412bf2f1e0ec97371bf72eb39ce091c3917348ecd62b526478feb95b73c828b44693c6f78482dcfa1",
+      "fileSize": 55849
     }
   },
   "dependents": [

@@ -19,8 +19,7 @@
   },
   "dependents": [],
   "optionalDependents": [
-    "E0SdeAoH",
-    "J9McOdzy"
+    "E0SdeAoH"
   ],
   "clientSide": "required",
   "serverSide": "required"

@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "fFEIiSDQ",
       "slug": "supplementaries",
-      "versionId": "MpRgZvM7",
-      "versionNumber": "1.21.1-4.1.8",
-      "filename": "supplementaries-1.21.1-4.1.8-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/MpRgZvM7/supplementaries-1.21.1-4.1.8-neoforge.jar",
-      "sha1": "3b52d6c563c7a46ba9abb047a12153cf809e848e",
-      "sha512": "4b7b367d85bf0f60485b4743421c52bdc02982aa0de1b5ae66f815651e9f334507f810eb795766ca8f3ba2532209bc814d0aff1c87e76cf2dceef89132f98762",
-      "fileSize": 13948218
+      "versionId": "J8GtmkEY",
+      "versionNumber": "1.21.1-4.1.10",
+      "filename": "supplementaries-1.21.1-4.1.10-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/J8GtmkEY/supplementaries-1.21.1-4.1.10-neoforge.jar",
+      "sha1": "7bc1443114a509957e685eaddff7feef46961e29",
+      "sha512": "ae6b26b7ab2604c465e1ed167faffd946adf12a8c347cd8d8e489f79997fa9dd4b31d1663743f07e42f8cd0b93a717f2915a2dad3ad50ea4a63e40b64460854f",
+      "fileSize": 13949454
     }
   },
   "dependents": [],

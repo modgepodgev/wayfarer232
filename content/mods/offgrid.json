@@ -1,0 +1,23 @@
+{
+  "name": "Offgrid",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "vvgTqF0n",
+      "slug": "offgrid",
+      "versionId": "g9AQpTll",
+      "versionNumber": "2.0.1+1.21.1-neoforge",
+      "filename": "offgrid-neoforge-2.0.1+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/vvgTqF0n/versions/g9AQpTll/offgrid-neoforge-2.0.1%2B1.21.1.jar",
+      "sha1": "4247a95690874c613ce2b0c00817ea9c5d9575e7",
+      "sha512": "4ec94def0ecdcc3b8820edff0fae3917f7484b3a67838bf4019086540544d6cc7823de8e925dd48180a547e9ba74d70a202b92b4d8ab106d2293adc05433a695",
+      "fileSize": 991746
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

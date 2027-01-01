@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "SNVQ2c0g",
       "slug": "mru",
-      "versionId": "Kpai1paZ",
-      "versionNumber": "1.0.41+1.21.1-neoforge",
-      "filename": "mru-1.0.41+1.21.1-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/SNVQ2c0g/versions/Kpai1paZ/mru-1.0.41%2B1.21.1-neoforge.jar",
-      "sha1": "c06ebac32fb438a1efc705a9d367c425cc86fa18",
-      "sha512": "463127834c3c0e6f4a849849640be66e5ba666bd9e00121dbd390dc368b55efc9bfd2155ba58817cc88ce0138687970e3ef2ab84273566890b15b4b4a70c6199",
-      "fileSize": 151764
+      "versionId": "Tx0kE158",
+      "versionNumber": "1.0.49+1.21.1-neoforge",
+      "filename": "mru-1.0.49+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/SNVQ2c0g/versions/Tx0kE158/mru-1.0.49%2B1.21.1-neoforge.jar",
+      "sha1": "ff7d3fdbd7c8c722c139fabf626a66f0e32580fe",
+      "sha512": "f1ea36e7681b174018ec0f307bc0d2e8c9c610fe5380f2bc3dab94fecf6d65b031c3e1145f3149eece7367c3445da954da775d415cb897ecbddaf13dc604d161",
+      "fileSize": 242246
     }
   },
   "dependents": [
